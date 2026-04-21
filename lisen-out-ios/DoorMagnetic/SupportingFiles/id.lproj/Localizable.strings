@@ -1,0 +1,198 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "Batal";
+"comm_yes" = "Oke";
+"comm_success" = "Sukses";
+"comm_failure" = "Kegagalan";
+"comm_delete" = "Hapus";
+
+// halaman masuk
+"login_mobile_login" = "Masuk dengan nomor ponsel";
+"login_mobile_num" = "Nomor ponsel (hanya di Tiongkok)";
+"login_mobile_code" = "Kode verifikasi";
+"login_get_code" = "Dapatkan kode verifikasi";
+"login_login" = "Masuk";
+"register_title" = "Daftar";
+"register_phone_or_email" = "Nomor ponsel/email";
+"login_password_placeholder" = "Silakan masukkan kata sandi Anda";
+"login_forget_password" = "Lupa kata sandi";
+"login_phone_title" = "Masuk dengan nomor ponsel";
+"login_password_title" = "Kata sandi masuk";
+"login_read_and_agree" = "Saya telah membaca dan menyetujui";
+"login_privacy_policy" = "Kebijakan Privasi";
+"login_and" = "dan";
+"login_user_agreement" = "\"Perjanjian Pengguna\"";
+"login_selected_agreement_toast" = "Harap setujui\" Kebijakan Privasi \"dan\" Perjanjian Pengguna \"";
+"login_reget_code" = "Kirim ulang";
+"login_mobile_num_toast" = "Silakan masukkan nomor ponsel Anda";
+"login_mobile_code_toast" = "Silakan masukkan kode verifikasi";
+"login_mobile_num_correct_toast" = "Silakan masukkan akun yang benar";
+"login_toast_fail" = "Gagal masuk";
+// halaman pendaftaran
+"register_password_ensure" = "Konfirmasi kata sandi";
+"register_account_toast" = "Silakan masukkan nama pengguna";
+"register_password_toast" = "Kata sandinya berbeda dua kali";
+"register_password_count_toast" = "Panjang kata sandi 5-20 karakter";
+
+// Sensor pintu rumah
+"tabbar_menci" = "Sensor pintu";
+"main_add_device" = "Tambahkan perangkat";
+"main_center_title" = "Perangkat saya";
+"main_weather" = "Cuaca";
+"main_alarm" = "Alarm";
+"main_quick_recording" = "Perekaman Cepat";
+"main_alarm_tip" = "Saat menggunakan mode alarm, pengaturan suara lainnya untuk sementara tidak valid";
+"main_alarm_close_tip" = "Harap tutup mode alarm dan lanjutkan pengoperasian";
+"main_recording_close_tip" = "Harap tutup rekaman cepat sebelum melanjutkan";
+"main_recording" = "Rekaman";
+"main_recording_tip" = "Saat menggunakan mode perekaman cepat, pengaturan suara lainnya untuk sementara tidak valid";
+//Jendela pop-up alamat pilihan laman beranda
+"address_pop_address" = "Silakan pilih alamat:";
+"address_pop_count" = "Silakan pilih berapa kali:";
+//Jendela pop-up waktu pemilihan laman beranda
+"time_pop_start" = "Waktu mulai:";
+"time_pop_end" = "Waktu berakhir:";
+//Jendela pop-up rekaman pilihan laman beranda
+"record_pop_history" = "Rekaman riwayat";
+"record_pop_again" = "Rekam ulang";
+"record_pop_close" = "Tutup";
+"record_pop_save" = "simpan";
+"record_pop_tip" = "Tekan lama untuk merekam suara";
+
+//Tambahkan halaman permintaan perangkat pencarian perangkat
+"main_binding_device" = "Perangkat yang mengikat";
+"main_binding_condition1_1" = "1. Harap konfirmasi untuk menghidupkan telepon";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "Dan koneksi";
+"main_binding_condition1_4" = "jaringan 2.4GWIFI. (Seperti yang ditunjukkan pada gambar di bawah, nama WIFI tanpa \"_5G\" adalah jaringan 2.4G)";
+"main_binding_condition2_1" = "2. Silakan tekan tombol pada sensor pintu";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Nyalakan lampu biru dan bangunkan perangkat.";
+"main_binding_condition3_1" = "3. Klik pada tombol di bawah,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "lakukan distribusi jaringan peralatan.";
+"main_search_device" = "Cari perangkat";
+"main_search_device_success" = "Berhasil mencari perangkat";
+
+"main_search_bluetooth_fail" = "Koneksi Bluetooth gagal";
+"main_search_searching" = "Mencari...";
+"main_search_open_bluetooth_tip" = "Silakan aktifkan Bluetooth";
+"main_search_no_address_tip" = "Izin lokasi geografis tidak diperoleh";
+//Tambahkan perangkat pengikat perangkat
+"main_device_connecting" = "Perangkat menyambung...";
+"main_device_bingding" = "Pengikatan perangkat...";
+"main_device_bingding_noimsi" = "Imsi tidak diperoleh";
+"main_device_bingding_fail" = "Pengikatan perangkat berhasil";
+"main_device_bingding_success" = "Pengikatan perangkat gagal";
+//Tambahkan jendela pop-up kegagalan pencarian perangkat
+"main_search_device_fail" = "Pencarian gagal";
+"main_search_device_fail_subtitle" = "Perangkat tidak terdeteksi";
+"main_search_device_again" = "Cari lagi";
+//Tambahkan halaman perangkat yang mengikat perangkat
+"main_device_binding_fail" = "Pengikatan gagal";
+"main_device_binding_fail_subtitle" = "Kata sandi WIFI salah";
+"main_device_binding_again" = "Mengikat ulang";
+"main_binding_device_name" = "Nama perangkat";
+"main_binding_device_name_place" = "Harap beri nama perangkat Anda";
+"main_binding_device_wifi_name" = "nama WiFi";
+"main_binding_device_wifi_name_sub" = "(Silahkan pilih 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "kata sandi WIFI";
+"main_binding_device_wifi_pass_place" = "Masukkan kata sandi Anda";
+"main_binding_device_wifi_toast" = "Silakan masukkan nama WiFi";
+"main_binding_device_wifi_pass_toast" = "Silakan masukkan kata sandi WIFI";
+//Detail perangkat
+"main_deviceInfo_title" = "Detail Perangkat";
+"main_deviceInfo_record" = "Ganti catatan";
+"main_deviceInfo_deviceId" = "ID Perangkat";
+"main_deviceInfo_state" = "Status sensor pintu";
+"main_deviceInfo_wifi" = "Nama WIFI";
+"main_deviceInfo_dianchi" = "Baterai";
+"main_deviceInfo_reset" = "Konfigurasi ulang jaringan";
+"main_deviceInfo_delete" = "Lepaskan ikatan perangkat";
+"main_deviceInfo_on" = "aktif";
+"main_deviceInfo_off" = "mati";
+"main_deviceInfo_high_battery" = "Baterai tinggi";
+"main_deviceInfo_low_battery" = "Baterai lemah";
+//Detail perangkat-Jendela pop-up Lepas ikatan perangkat
+"unbind_device_tip" = "Lepaskan ikatan perangkat?";
+
+
+
+// Skenario-Beranda
+"tabbar_scene" = "mode";
+"scene_delete_tip" = "Apakah Anda yakin ingin menghapus?";
+"scene_edit" = "Setel mode";
+// Subhalaman skenario-modifikasi skenario-bayar-per-tayang
+"scene_edit_count" = "Bayar per tayang";
+"scene_edit_name_place" = "Silakan masuk";
+"scene_edit_scene_name" = "nama skema";
+"scene_edit_choose_time" = "Pilih tanggal";
+"scene_edit_device_name" = "Nama perangkat";
+"scene_edit_play_count" = "Jumlah pemutaran";
+"scene_edit_choose_voice" = "Pilih Suara";
+"scene_edit_scene_name_tip" = "Silakan masukkan nama mode";
+"scene_edit_choose_time_tip" = "Pilih tanggal dan waktu";
+"scene_edit_choose_voice_tip" = "Silakan pilih suara";
+// Subhalaman pemutaran skenario-modifikasi dengan waktu skenario
+"scene_edit_time" = "pemutaran terjadwal";
+"scene_edit_week" = "Ulangi pemutaran";
+"scene_edit_start" = "Waktu mulai";
+"scene_edit_end" = "Waktu berakhir";
+"scene_edit_week_tip" = "Silakan pilih waktu pengulangan";
+"scene_edit_start_tip" = "Silakan pilih waktu mulai";
+"scene_edit_end_tip" = "Silakan pilih waktu berakhir";
+// Halaman suara pilihan skenario
+"scene_edit_record" = "Rekaman";
+
+
+
+// Halaman Beranda Suara
+"tabbar_yuyin" = "Suara";
+"yuyin_recommend" = "disarankan";
+"yuyin_hot" = "Panas";
+"voice_play" = "mainkan";
+"voice_pause" = "Jeda";
+"voice_count_unit" = "kali";
+
+
+// Halaman Beranda Umum
+"tabbar_tongyong" = "Umum";
+"me_logout_tip" = "Apakah Anda ingin keluar?";
+// Halaman pengaturan umum
+"me_setting" = "pengaturan";
+"change_password_title" = "Ubah kata sandi";
+// Halaman Umum-Tentang
+"me_about" = "tentang";
+"me_about_version" = "Versi firmware";
+"me_about_agreement" = "Perjanjian Layanan";
+"me_about_policy" = "Kebijakan Privasi";
+"me_about_user_manual" = "Petunjuk penggunaan";
+// Halaman Pembaruan Umum Tentang Firmware
+"me_about_update_title" = "Perbarui deskripsi";
+// Halaman umpan balik layanan pelanggan umum
+"me_feedback" = "Umpan Balik Masalah";
+"me_feedback_title" = "Isi judul";
+"me_feedback_content" = "Isi teks";
+"me_feedback_tip" = "Silakan masukkan konten atau pilih gambar";
+
+"week1" = "Senin";
+"week2" = "Selasa";
+"week3" = "Rabu";
+"week4" = "Kamis";
+"week5" = "Jumat";
+"week6" = "Sabtu";
+"week7" = "Minggu";
+
+"logout" = "Hapus rekening";
+"logout_toast" = "Apakah Anda ingin menghapus akun？";
+
+
+
+
+

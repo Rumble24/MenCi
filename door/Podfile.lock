@@ -1,0 +1,125 @@
+PODS:
+  - Alamofire (5.8.1)
+  - AppAuth (1.6.2):
+    - AppAuth/Core (= 1.6.2)
+    - AppAuth/ExternalUserAgent (= 1.6.2)
+  - AppAuth/Core (1.6.2)
+  - AppAuth/ExternalUserAgent (1.6.2):
+    - AppAuth/Core
+  - FBAEMKit (11.1.0):
+    - FBAEMKit/AEM (= 11.1.0)
+  - FBAEMKit/AEM (11.1.0):
+    - FBSDKCoreKit_Basics (~> 11.1.0)
+  - FBSDKCoreKit (11.1.0):
+    - FBSDKCoreKit/Core (= 11.1.0)
+  - FBSDKCoreKit/Core (11.1.0):
+    - FBAEMKit (~> 11.1.0)
+    - FBSDKCoreKit_Basics (~> 11.1.0)
+  - FBSDKCoreKit_Basics (11.1.0):
+    - FBSDKCoreKit_Basics/Basics (= 11.1.0)
+  - FBSDKCoreKit_Basics/Basics (11.1.0)
+  - FBSDKLoginKit (11.1.0):
+    - FBSDKLoginKit/Login (= 11.1.0)
+  - FBSDKLoginKit/Login (11.1.0):
+    - FBSDKCoreKit (~> 11.1.0)
+    - FBSDKCoreKit_Basics (~> 11.1.0)
+  - GoogleSignIn (7.0.0):
+    - AppAuth (~> 1.5)
+    - GTMAppAuth (< 3.0, >= 1.3)
+    - GTMSessionFetcher/Core (< 4.0, >= 1.1)
+  - GTMAppAuth (2.0.0):
+    - AppAuth/Core (~> 1.6)
+    - GTMSessionFetcher/Core (< 4.0, >= 1.5)
+  - GTMSessionFetcher/Core (3.2.0)
+  - HandyJSON (5.0.2)
+  - HXPHPicker/Core (1.2.2)
+  - HXPHPicker/Picker (1.2.2):
+    - HXPHPicker/Core
+  - IQKeyboardManagerSwift (6.5.16)
+  - JXPageControl (0.1.5):
+    - JXPageControl/Common (= 0.1.5)
+    - JXPageControl/Jump (= 0.1.5)
+    - JXPageControl/Transform (= 0.1.5)
+  - JXPageControl/Common (0.1.5)
+  - JXPageControl/Jump (0.1.5):
+    - JXPageControl/Common
+  - JXPageControl/Transform (0.1.5):
+    - JXPageControl/Common
+  - JXPagingView/Paging (2.1.1)
+  - JXSegmentedView (1.3.0)
+  - Kingfisher (6.3.1)
+  - MarqueeLabel (4.3.1)
+  - MJRefresh (3.7.6)
+  - NVActivityIndicatorView (4.7.0):
+    - NVActivityIndicatorView/Presenter (= 4.7.0)
+  - NVActivityIndicatorView/Presenter (4.7.0)
+  - SnapKit (5.6.0)
+  - YYText (1.0.7)
+
+DEPENDENCIES:
+  - Alamofire
+  - FBSDKLoginKit (= 11.1.0)
+  - GoogleSignIn
+  - HandyJSON
+  - HXPHPicker/Picker
+  - IQKeyboardManagerSwift
+  - JXPageControl
+  - JXPagingView/Paging (= 2.1.1)
+  - JXSegmentedView
+  - Kingfisher
+  - MarqueeLabel (= 4.3.1)
+  - MJRefresh
+  - NVActivityIndicatorView (= 4.7.0)
+  - SnapKit
+  - YYText
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - Alamofire
+    - AppAuth
+    - FBAEMKit
+    - FBSDKCoreKit
+    - FBSDKCoreKit_Basics
+    - FBSDKLoginKit
+    - GoogleSignIn
+    - GTMAppAuth
+    - GTMSessionFetcher
+    - HandyJSON
+    - HXPHPicker
+    - IQKeyboardManagerSwift
+    - JXPageControl
+    - JXPagingView
+    - JXSegmentedView
+    - Kingfisher
+    - MarqueeLabel
+    - MJRefresh
+    - NVActivityIndicatorView
+    - SnapKit
+    - YYText
+
+SPEC CHECKSUMS:
+  Alamofire: 3ca42e259043ee0dc5c0cdd76c4bc568b8e42af7
+  AppAuth: 3bb1d1cd9340bd09f5ed189fb00b1cc28e1e8570
+  FBAEMKit: 5c8a8d08e5b2c79628490784883e0fcc75b12615
+  FBSDKCoreKit: 7ccb8b4bb2b5ee2ad94327b774dc23f03509675d
+  FBSDKCoreKit_Basics: 8f978bce195845f609b0ec6b425949d0d24f525b
+  FBSDKLoginKit: d65eb587a9eaa89295338fb0bb3b358bde0b7ae4
+  GoogleSignIn: b232380cf495a429b8095d3178a8d5855b42e842
+  GTMAppAuth: 99fb010047ba3973b7026e45393f51f27ab965ae
+  GTMSessionFetcher: 41b9ef0b4c08a6db4b7eb51a21ae5183ec99a2c8
+  HandyJSON: 9e4e236f5d2dbefad5155a77417bbea438201c03
+  HXPHPicker: b04f9b8e5b3c2b5a18f7fce07135b32a182c2f8b
+  IQKeyboardManagerSwift: 12d89768845bb77b55cc092ecc2b1f9370f06b76
+  JXPageControl: e9487b39e2e58fc17790833214f3b8e935bef98b
+  JXPagingView: 99140c6f7f64abec35bc2dfc87c17ca049cafe76
+  JXSegmentedView: fec0d335355b6e019c494fe2e030bde8a36d2df6
+  Kingfisher: 016c8b653a35add51dd34a3aba36b580041acc74
+  MarqueeLabel: da4b9cf619fe70c75d7bab4580b0b4a0b868aa6b
+  MJRefresh: 2fe7fb43a5167ceda20bb7e63f130c04fd1814a5
+  NVActivityIndicatorView: b19ddab2576f805cbe0fb2306cba3476e09a1dea
+  SnapKit: e01d52ebb8ddbc333eefe2132acf85c8227d9c25
+  YYText: 5c461d709e24d55a182d1441c41dc639a18a4849
+
+PODFILE CHECKSUM: 84441963d19e2b68cf6c7f6e670f1d8c864d7a61
+
+COCOAPODS: 1.13.0

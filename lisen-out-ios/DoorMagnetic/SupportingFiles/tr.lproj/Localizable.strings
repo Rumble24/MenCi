@@ -1,0 +1,199 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "İptal";
+"comm_yes" = "Tamam";
+"comm_success" = "Başarılı";
+"comm_failure" = "Başarısız";
+"comm_delete" = "Sil";
+
+// Giriş sayfası
+"login_mobile_login" = "Cep telefonu numarasıyla giriş yapın";
+"login_mobile_num" = "Cep telefonu numarası (yalnızca Çin'de)";
+"login_mobile_code" = "Doğrulama kodu";
+"login_get_code" = "Doğrulama kodunu alın";
+"login_login" = "Giriş";
+"register_title" = "Kaydol";
+"register_phone_or_email" = "Cep telefonu numarası/e-posta";
+"login_password_placeholder" = "Lütfen şifrenizi girin";
+"login_forget_password" = "Şifreyi unuttum";
+"login_phone_title" = "Cep telefonu numarasıyla giriş yapın";
+"login_password_title" = "Şifreyle oturum açma";
+"login_read_and_agree" = "Okudum ve kabul ediyorum";
+"login_privacy_policy" = "Gizlilik Politikası";
+"login_and" = "ve";
+"login_user_agreement" = "\"Kullanıcı Sözleşmesi\"";
+"login_selected_agreement_toast" = "Lütfen \"Gizlilik Politikası\"nı ve \"Kullanıcı Sözleşmesi\"ni kabul edin";
+"login_reget_code" = "Yeniden Gönder";
+"login_mobile_num_toast" = "Lütfen cep telefonu numaranızı girin";
+"login_mobile_code_toast" = "Lütfen doğrulama kodunu girin";
+"login_mobile_num_correct_toast" = "Lütfen doğru hesabı girin";
+"login_toast_fail" = "Oturum açma başarısız oldu";
+// kayıt sayfası
+"register_password_ensure" = "Şifre onayı";
+"register_account_toast" = "Lütfen kullanıcı adını girin";
+"register_password_toast" = "Şifreler iki kez farklı";
+"register_password_count_toast" = "Şifre uzunluğu 5-20 karakterdir";
+
+// Ev kapısı sensörü
+"tabbar_menci" = "Kapı sensörü";
+"main_add_device" = "Cihaz ekle";
+"main_center_title" = "Cihazım";
+"main_weather" = "Hava Durumu";
+"main_alarm" = "Alarm";
+"main_quick_recording" = "Hızlı Kayıt";
+"main_alarm_tip" = "Alarm modunu kullanırken diğer ses ayarları geçici olarak geçersiz olacaktır";
+"main_alarm_close_tip" = "Lütfen alarm modunu kapatın ve işleme devam edin";
+"main_recording_close_tip" = "Devam etmeden önce lütfen hızlı kaydı kapatın";
+"main_recording" = "Kayıt yapılıyor";
+"main_recording_tip" = "Hızlı kayıt modunu kullanırken diğer ses ayarları geçici olarak geçersiz olacaktır";
+//Ana sayfa-adres seçme açılır penceresi
+"address_pop_address" = "Lütfen bir adres seçin:";
+"address_pop_count" = "Lütfen kaç kez olduğunu seçin:";
+//Ana sayfa-zaman seçme açılır penceresi
+"time_pop_start" = "Başlangıç ​​zamanı:";
+"time_pop_end" = "Bitiş zamanı:";
+//Ana sayfa-kayıt açılır penceresini seç
+"record_pop_history" = "Geçmiş kaydı";
+"record_pop_again" = "Yeniden kaydet";
+"record_pop_close" = "Kapat";
+"record_pop_save" = "kaydet";
+"record_pop_tip" = "Sesi kaydetmek için uzun basın";
+
+//Cihaz arama cihazı istemi sayfasını ekle
+"main_binding_device" = "Bağlama aygıtı";
+"main_binding_condition1_1" = "1. Lütfen telefonu açmayı onaylayın";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "Ve bağlantı";
+"main_binding_condition1_4" = "2.4GWIFI ağı. (Aşağıdaki şekilde gösterildiği gibi, \"_5G\" içermeyen WIFI adı 2.4G ağıdır)";
+"main_binding_condition2_1" = "2. Lütfen kapı sensöründeki düğmeye basın";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Mavi ışığı açın ve cihazı uyandırın.";
+"main_binding_condition3_1" = "3. Aşağıdaki düğmeye tıklayın,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "eşyalar ağ dağıtımı gerçekleştir.";
+"main_search_device" = "Cihazda ara";
+"main_search_device_success" = "Cihazı başarıyla arayın";
+
+"main_search_bluetooth_fail" = "Bluetooth bağlantısı başarısız oldu";
+"main_search_searching" = "Arıyor...";
+"main_search_open_bluetooth_tip" = "Lütfen Bluetooth'u açın";
+"main_search_no_address_tip" = "Coğrafi konum izni alınamadı";
+//Cihaza bağlanan cihazı ekle
+"main_device_connecting" = "Cihaz bağlanıyor...";
+"main_device_bingding" = "Cihaz bağlama...";
+"main_device_bingding_noimsi" = "Imsi alınamadı";
+"main_device_bingding_fail" = "Cihaz bağlama başarılı";
+"main_device_bingding_success" = "Cihaz bağlama başarısız oldu";
+//Cihaz arama hatası açılır penceresini ekleyin
+"main_search_device_fail" = "Arama başarısız oldu";
+"main_search_device_fail_subtitle" = "Aygıt algılanmadı";
+"main_search_device_again" = "Tekrar ara";
+//Cihaz bağlama cihazı sayfasını ekle
+"main_device_binding_fail" = "Bağlama başarısız oldu";
+"main_device_binding_fail_subtitle" = "Yanlış WIFI şifresi";
+"main_device_binding_again" = "Yeniden bağlama";
+"main_binding_device_name" = "Cihaz adı";
+"main_binding_device_name_place" = "Lütfen cihazınıza bir ad verin";
+"main_binding_device_wifi_name" = "WiFi adı";
+"main_binding_device_wifi_name_sub" = "(Lütfen 2.4GWIFI'yi seçin)";
+"main_binding_device_wifi_pass" = "WIFI şifresi";
+"main_binding_device_wifi_pass_place" = "Şifrenizi girin";
+"main_binding_device_wifi_toast" = "Lütfen WiFi adını girin";
+"main_binding_device_wifi_pass_toast" = "Lütfen WIFI şifresini girin";
+//Cihaz ayrıntıları
+"main_deviceInfo_title" = "Cihaz Ayrıntıları";
+"main_deviceInfo_record" = "Kaydı değiştir";
+"main_deviceInfo_deviceId" = "Cihaz Kimliği";
+"main_deviceInfo_state" = "Kapı sensörü durumu";
+"main_deviceInfo_wifi" = "WIFI adı";
+"main_deviceInfo_dianchi" = "Pil";
+"main_deviceInfo_reset" = "Ağın yeniden yapılandırılması";
+"main_deviceInfo_delete" = "Cihazın bağlantısını kaldır";
+"main_deviceInfo_on" = "açık";
+"main_deviceInfo_off" = "kapalı";
+"main_deviceInfo_high_battery" = "Pil seviyesi yüksek";
+"main_deviceInfo_low_battery" = "Pil zayıf";
+//Cihaz ayrıntıları-Cihazın bağlantısını kaldır açılır penceresi
+"unbind_device_tip" = "Aygıtın bağlantısı çözülsün mü?";
+
+
+
+// Senaryo-Anasayfa
+"tabbar_scene" = "Mod";
+"scene_delete_tip" = "Sahneyi silmek istediğinizden emin misiniz?";
+"scene_edit" = "Modu Ayarla";
+// Senaryoyu değiştirme senaryosu izleme başına ödeme alt sayfası
+"scene_edit_count" = "İzleme başına ödeme";
+"scene_edit_name_place" = "Lütfen girin";
+"scene_edit_scene_name" = "şema adı";
+"scene_edit_choose_time" = "Tarih seçin";
+"scene_edit_device_name" = "Cihaz adı";
+"scene_edit_play_count" = "Oynatma sayısı";
+"scene_edit_choose_voice" = "Ses Seç";
+"scene_edit_scene_name_tip" = "Lütfen mod adını girin";
+"scene_edit_choose_time_tip" = "Tarih ve saati seçin";
+"scene_edit_choose_voice_tip" = "Lütfen bir ses seçin";
+// Senaryo-senaryo zamanlı oynatma alt sayfasını değiştir
+"scene_edit_time" = "planlanmış oynatma";
+"scene_edit_week" = "Tekrar oynat";
+"scene_edit_start" = "Başlangıç ​​zamanı";
+"scene_edit_end" = "Bitiş zamanı";
+"scene_edit_week_tip" = "Lütfen bir tekrar süresi seçin";
+"scene_edit_start_tip" = "Lütfen bir başlangıç ​​zamanı seçin";
+"scene_edit_end_tip" = "Lütfen bitiş zamanını seçin";
+// Senaryo seçimiyle ses sayfası
+"scene_edit_record" = "Kaydediliyor";
+
+
+
+// Ses-Ana Sayfa
+"tabbar_yuyin" = "Ses";
+"yuyin_recommend" = "tavsiye edilen";
+"yuyin_hot" = "Sıcak";
+"voice_play" = "oynat";
+"voice_pause" = "Duraklat";
+"voice_count_unit" = "kat";
+
+
+// Genel-Ana Sayfa
+"tabbar_tongyong" = "Genel";
+"me_logout_tip" = "Oturumu kapatmak istiyor musunuz?";
+// Genel ayarlar sayfası
+"me_setting" = "ayar";
+"change_password_title" = "Şifreyi değiştir";
+// Genel-Hakkında sayfası
+"me_about" = "hakkında";
+"me_about_version" = "Ürün yazılımı sürümü";
+"me_about_agreement" = "Hizmet Sözleşmesi";
+"me_about_policy" = "Gizlilik Politikası";
+"me_about_user_manual" = "Kullanım talimatları";
+// Genel-Firmware Güncelleme Sayfası Hakkında
+"me_about_update_title" = "Açıklamayı güncelle";
+// Genel müşteri hizmetleri geri bildirim sayfası
+"me_feedback" = "Sorun Geri Bildirimi";
+"me_feedback_title" = "Başlığı doldurun";
+"me_feedback_content" = "Metni doldurun";
+"me_feedback_tip" = "Lütfen içerik girin veya bir resim seçin";
+
+"week1" = "Pazartesi";
+"week2" = "Salı";
+"week3" = "Çarşamba";
+"week4" = "Perşembe";
+"week5" = "Cuma";
+"week6" = "Cumartesi";
+"week7" = "Pazar";
+
+"logout" = "Hesabı sil";
+"logout_toast" = "Hesabı silmek ister misiniz?";
+
+
+
+
+
+

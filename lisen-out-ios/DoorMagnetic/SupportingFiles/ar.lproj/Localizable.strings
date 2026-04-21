@@ -1,0 +1,194 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_yes" = "موافق";
+"comm_no" = "إلغاء";
+"comm_success" = "النجاح";
+"comm_failure" = "فشل";
+"comm_delete" = "حذف";
+
+// صفحة تسجيل الدخول
+"login_mobile_login" = "تسجيل الدخول برقم الهاتف المحمول";
+"login_mobile_num" = "رقم الهاتف المحمول (فقط في الصين)";
+"login_mobile_code" = "رمز التحقق";
+"login_get_code" = "الحصول على رمز التحقق";
+"login_login" = "تسجيل الدخول";
+"register_title" = "التسجيل";
+"register_phone_or_email" = "رقم الهاتف المحمول/البريد الإلكتروني";
+"login_password_placeholder" = "الرجاء إدخال كلمة المرور الخاصة بك";
+"login_forget_password" = "نسيت كلمة المرور";
+"login_phone_title" = "تسجيل الدخول باستخدام رقم الهاتف المحمول";
+"login_password_title" = "تسجيل الدخول بكلمة المرور";
+"login_read_and_agree" = "لقد قرأت ووافقت";
+"login_privacy_policy" = "سياسة الخصوصية";
+"login_and" = "و";
+"login_user_agreement" = "اتفاقية المستخدم";
+"login_selected_agreement_toast" = "يُرجى الموافقة على سياسة الخصوصية واتفاقية المستخدم";
+"login_reget_code" = "إعادة الإرسال";
+"login_mobile_num_toast" = "الرجاء إدخال رقم هاتفك المحمول";
+"login_mobile_code_toast" = "الرجاء إدخال رمز التحقق";
+"login_mobile_num_correct_toast" = "الرجاء إدخال الحساب الصحيح";
+"login_toast_fail" = "فشل تسجيل الدخول";
+// صفحة التسجيل
+"register_password_ensure" = "تأكيد كلمة المرور";
+"register_account_toast" = "الرجاء إدخال اسم المستخدم";
+"register_password_toast" = "كلمات المرور مختلفة مرتين";
+"register_password_count_toast" = "طول كلمة المرور هو 5-20 حرفًا";
+
+
+// مستشعر باب المنزل
+"tabbar_menci" = "جهاز استشعار الباب";
+"main_add_device" = "إضافة جهاز";
+"main_center_title" = "جهازي";
+"main_weather" = "الطقس";
+"main_alarm" = "إنذار";
+"main_quick_recording" = "تسجيل سريع";
+"main_alarm_tip" = "عند استخدام وضع المنبه، ستكون إعدادات الصوت الأخرى غير صالحة مؤقتًا";
+"main_alarm_close_tip" = "يُرجى إغلاق وضع التنبيه ومتابعة العملية";
+"main_recording_close_tip" = "الرجاء إغلاق التسجيل السريع قبل المتابعة";
+"main_recording" = "التسجيل";
+"main_recording_tip" = "عند استخدام وضع التسجيل السريع، ستكون إعدادات الصوت الأخرى غير صالحة مؤقتًا";
+// الصفحة الرئيسية - نافذة منبثقة لتحديد العنوان
+"address_pop_address" = "الرجاء تحديد عنوان:";
+"address_pop_count" = "يُرجى تحديد عدد المرات:";
+// الصفحة الرئيسية - نافذة منبثقة لتحديد الوقت
+"time_pop_start" = "وقت البدء:";
+"time_pop_end" = "وقت الانتهاء:";
+// الصفحة الرئيسية - اختر نافذة منبثقة للتسجيل
+"record_pop_history" = "تسجيل التاريخ";
+"record_pop_again" = "إعادة التسجيل";
+"record_pop_close" = "إغلاق";
+"record_pop_save" = "حفظ";
+"record_pop_tip" = "الضغط لفترة طويلة لتسجيل الصوت";
+
+// أضف صفحة مطالبة جهاز البحث عن الجهاز
+"main_binding_device" = "جهاز الربط";
+"main_binding_condition1_1" = "1. برجاء التأكيد لتشغيل الهاتف";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "والاتصال";
+"main_binding_condition1_4" = "شبكة 2.4GWIFI. (كما هو موضح في الشكل أدناه، اسم WIFI بدون \"_5G\" هو شبكة 2.4G)";
+"main_binding_condition2_1" = "2. برجاء الضغط على الزر الموجود على مستشعر الباب";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "قم بتشغيل الضوء الأزرق وقم بتنشيط الجهاز.";
+"main_binding_condition3_1" = "3. انقر على الزر أدناه";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "شبكة توزيع المعدات.";
+"main_search_device" = "جهاز البحث";
+"main_search_device_success" = "تم البحث عن الجهاز بنجاح";
+
+"main_search_bluetooth_fail" = "فشل اتصال Bluetooth";
+"main_search_searching" = "جارٍ البحث...";
+"main_search_open_bluetooth_tip" = "يُرجى تشغيل Bluetooth";
+"main_search_no_address_tip" = "لم يتم الحصول على إذن الموقع الجغرافي";
+// إضافة جهاز ربط الجهاز
+"main_device_connecting" = "الجهاز متصل...";
+"main_device_bingding" = "ربط الجهاز...";
+"main_device_bingding_noimsi" = "لم يتم الحصول على Imsi";
+"main_device_bingding_fail" = "تم ربط الجهاز بنجاح";
+"main_device_bingding_success" = "فشل ربط الجهاز";
+// إضافة نافذة منبثقة لفشل البحث عن الجهاز
+"main_search_device_fail" = "فشل البحث";
+"main_search_device_fail_subtitle" = "لم يتم اكتشاف الجهاز";
+"main_search_device_again" = "ابحث مرة أخرى";
+// إضافة صفحة جهاز ربط الجهاز
+"main_device_binding_fail" = "فشل الربط";
+"main_device_binding_fail_subtitle" = "كلمة مرور WIFI خاطئة";
+"main_device_binding_again" = "إعادة الربط";
+"main_binding_device_name" = "اسم الجهاز";
+"main_binding_device_name_place" = "يُرجى تسمية جهازك";
+"main_binding_device_wifi_name" = "اسم WiFi";
+"main_binding_device_wifi_name_sub" = "(يُرجى تحديد 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "كلمة مرور WIFI";
+"main_binding_device_wifi_pass_place" = "أدخل كلمة المرور الخاصة بك";
+"main_binding_device_wifi_toast" = "الرجاء إدخال اسم WiFi";
+"main_binding_device_wifi_pass_toast" = "الرجاء إدخال كلمة مرور WIFI";
+// تفاصيل الجهاز
+"main_deviceInfo_title" = "تفاصيل الجهاز";
+"main_deviceInfo_record" = "تبديل السجل";
+"main_deviceInfo_deviceId" = "معرف الجهاز";
+"main_deviceInfo_state" = "حالة مستشعر الباب";
+"main_deviceInfo_wifi" = "اسم WIFI";
+"main_deviceInfo_dianchi" = "البطارية";
+"main_deviceInfo_reset" = "إعادة تكوين الشبكة";
+"main_deviceInfo_delete" = "إلغاء ربط الجهاز";
+"main_deviceInfo_on" = "on";
+"main_deviceInfo_off" = "off";
+"main_deviceInfo_high_battery" = "بطارية عالية";
+"main_deviceInfo_low_battery" = "البطارية منخفضة";
+// تفاصيل الجهاز - النافذة المنبثقة لإلغاء ربط الجهاز
+"unbind_device_tip" = "هل تريد إلغاء ربط الجهاز؟";
+
+
+
+// السيناريو-الصفحة الرئيسية
+"tabbar_scene" = "الوضع";
+"scene_delete_tip" = "هل أنت متأكد من رغبتك في الحذف؟";
+"scene_edit" = "ضبط الوضع";
+// صفحة فرعية لتعديل السيناريو للدفع لكل عرض
+"scene_edit_count" = "الدفع مقابل المشاهدة";
+"scene_edit_name_place" = "الرجاء الدخول";
+"scene_edit_scene_name" = "اسم المخطط";
+"scene_edit_choose_time" = "اختر التاريخ";
+"scene_edit_device_name" = "اسم الجهاز";
+"scene_edit_play_count" = "عدد مرات التشغيل";
+"scene_edit_choose_voice" = "اختر الصوت";
+"scene_edit_scene_name_tip" = "الرجاء إدخال اسم الوضع";
+"scene_edit_choose_time_tip" = "اختر التاريخ والوقت";
+"scene_edit_choose_voice_tip" = "الرجاء اختيار صوت";
+// صفحة فرعية للتشغيل بتوقيت السيناريو لتعديل السيناريو
+"scene_edit_time" = "التشغيل المجدول";
+"scene_edit_week" = "إعادة التشغيل";
+"scene_edit_start" = "وقت البدء";
+"scene_edit_end" = "وقت الانتهاء";
+"scene_edit_week_tip" = "يُرجى تحديد وقت التكرار";
+"scene_edit_start_tip" = "يُرجى تحديد وقت البدء";
+"scene_edit_end_tip" = "يُرجى تحديد وقت الانتهاء";
+// صفحة صوتية لتحديد السيناريو
+"scene_edit_record" = "التسجيل";
+
+
+
+// صفحة الصوت الرئيسية
+"tabbar_yuyin" = "صوت";
+"yuyin_recommend" = "مستحسن";
+"yuyin_hot" = "ساخن";
+"voice_play" = "تشغيل";
+"voice_pause" = "إيقاف مؤقت";
+"voice_count_unit" = "مرات";
+
+
+// عام-الصفحة الرئيسية
+"tabbar_tongyong" = "عام";
+"me_logout_tip" = "هل ترغب في تسجيل الخروج؟";
+// صفحة الإعدادات العامة
+"me_setting" = "الإعداد";
+"change_password_title" = "تغيير كلمة المرور";
+// عام-حول الصفحة
+"me_about" = "عن";
+"me_about_version" = "إصدار البرنامج الثابت";
+"me_about_agreement" = "اتفاقية الخدمة";
+"me_about_policy" = "سياسة الخصوصية";
+"me_about_user_manual" = "تعليمات الاستخدام";
+// صفحة تحديث عامة حول البرامج الثابتة
+"me_about_update_title" = "وصف التحديث";
+// صفحة ملاحظات خدمة العملاء العامة
+"me_feedback" = "ملاحظات حول المشكلة";
+"me_feedback_title" = "املأ العنوان";
+"me_feedback_content" = "املأ النص";
+"me_feedback_tip" = "الرجاء إدخال المحتوى أو تحديد صورة";
+
+"week1" = "الاثنين";
+"week2" = "الثلاثاء";
+"week3" = "الأربعاء";
+"week4" = "الخميس";
+"week5" = "الجمعة";
+"week6" = "السبت";
+"week7" = "الأحد";
+
+"logout" = "حذف حساب";
+"logout_toast" = "حذف الحساب？";

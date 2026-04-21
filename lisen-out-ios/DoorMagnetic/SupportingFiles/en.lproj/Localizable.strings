@@ -1,0 +1,222 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+//"comm_yes" = "确定";
+//"comm_no" = "取消";
+//"comm_success" = "成功";
+//"comm_failure" = "失败";
+//"comm_delete" = "删除";
+"comm_yes" = "Confirm";
+"comm_no" = "Cancel";
+"comm_success" = "Success";
+"comm_failure" = "Failure";
+"comm_delete" = "Delete";
+
+// 登录页面
+//"login_mobile_login" = "手机号登录";
+"login_mobile_login" = "Login via phone number";
+//"login_mobile_num" = "手机号(仅限中国区域)";
+"login_mobile_num" = "Phone number(Only China)";
+//"login_mobile_code" = "验证码";
+"login_mobile_code" = "Verification code";
+//"login_get_code" = "获取验证码";
+"login_get_code" = "Get Code";
+//"login_login" = "登录";
+"login_login" = "Log In";
+//"register_title" = "注册";
+"register_title" = "Register";
+//"register_phone_or_email" = "手机号/邮箱";
+"register_phone_or_email" = "Phone number or email";
+//"login_password_placeholder" = "请输入密码";
+"login_password_placeholder" = "Please enter password";
+//"login_forget_password" = "忘记密码";
+"login_forget_password" = "Forgot password";
+//"login_phone_title" = "手机号登录";
+"login_phone_title" = "Phone Login";
+//"login_password_title" = "密码登录";
+"login_password_title" = "Password Login";
+//"login_read_and_agree" = "我已阅读并同意 ";
+//"login_privacy_policy" = "《隐私政策》";
+//"login_and" = " 及 ";
+//"login_user_agreement" = "《用户协议》";
+//"login_selected_agreement_toast" = "请同意《隐私政策》和 《用户协议》";
+"login_read_and_agree" = "I have read and agree ";
+"login_privacy_policy" = "《Privacy Policy》";
+"login_and" = " and ";
+"login_user_agreement" = "《User Agreement》";
+"login_selected_agreement_toast" = "Please agree to the Privacy Policy and User Agreement";
+//"login_reget_code" = "重新发送";
+"login_reget_code" = "Resend";
+
+//"login_mobile_num_toast" = "请输入手机号";
+"login_mobile_num_toast" = "Enter your phone number";
+//"login_mobile_code_toast" = "请输入验证码";
+"login_mobile_code_toast" = "Enter your verification code";
+//"login_mobile_num_correct_toast" = "请输入正确的手机号";
+"login_mobile_num_correct_toast" = "Please enter the correct account";
+//"login_toast_fail" = "登录失败";
+"login_toast_fail" = "Login failed";
+// 注册页面
+//"register_password_ensure" = "密码确认";
+"register_password_ensure" = "Confirm password";
+//"register_password_toast" = "两次密码不一样";
+"register_password_toast" = "Two different passwords";
+"register_password_count_toast" = "Password length is 5-20 characters";
+
+// 首页门磁
+"tabbar_menci" = "Magic Voice Sensor";
+"main_add_device" = "Add device";
+"main_center_title" = "My device";
+"main_weather" = "Weather";
+"main_alarm" = "Alarm";
+"main_quick_recording" = "Quick Record";
+"main_alarm_tip" = "When using alarm mode, other voice settings will temporarily become invalid";
+"main_alarm_close_tip" = "Please turn off alarm mode before proceeding with the operation";
+"main_recording_close_tip" = "Please turn off Quick Record and proceed with the operation";
+"main_recording" = "Recording";
+"main_recording_tip" = "When using the quick recording mode, other voice settings will be temporarily invalid";
+// 首页-选择地址弹窗
+"address_pop_address" = "Please select an address：";
+"address_pop_count" = "Please select the number of times：";
+// 首页-选择时间弹窗
+"time_pop_start" = "Start time：";
+"time_pop_end" = "End time：";
+// 首页-选择录音弹窗
+"record_pop_history" = "Historical recording";
+"record_pop_again" = "Re record";
+"record_pop_close" = "Close";
+"record_pop_save" = "Save";
+"record_pop_tip" = "Long press to record voice";
+
+// 添加设备-搜索设备提示页面
+"main_binding_device" = "Bind device";
+"main_binding_condition1_1" = "1.Please confirm opening your phone";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "And Connection";
+"main_binding_condition1_4" = "2.4GWIFI network. (As shown in the figure below, the WIFI name without\" _5G \"is a 2.4G network strategy)";
+"main_binding_condition2_1" = "2.Please press the button on the door sensor";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Make the blue light turn on and wake up the device.";
+"main_binding_condition3_1" = "3.Click on the button below,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "perform equipment network distribution.";
+"main_search_device" = "Search device";
+"main_search_device_success" = "Search device successful";
+
+"main_search_bluetooth_fail" = "Bluetooth connection failed";
+"main_search_searching" = "Searching...";
+"main_search_open_bluetooth_tip" = "Please turn on Bluetooth";
+"main_search_no_address_tip" = "No geographic location permission obtained";
+// 添加设备-绑定设备
+"main_device_connecting" = "Device connecting...";
+"main_device_bingding" = "Device binding...";
+"main_device_bingding_noimsi" = "No imsi obtained";
+"main_device_bingding_fail" = "Device binding successful";
+"main_device_bingding_success" = "Device binding failed";
+// 添加设备-搜索失败弹窗
+"main_search_device_fail" = "Search failed";
+"main_search_device_fail_subtitle" = "No device detected";
+"main_search_device_again" = "Re search";
+// 添加设备-绑定设备页面
+"main_device_binding_fail" = "Binding failed";
+"main_device_binding_fail_subtitle" = "WIFI password error";
+"main_device_binding_again" = "Rebind";
+"main_binding_device_name" = "device name";
+"main_binding_device_name_place" = "Please name your device";
+"main_binding_device_wifi_name" = "WIFI Name";
+"main_binding_device_wifi_name_sub" = " (Select 2.4G)";
+"main_binding_device_wifi_pass" = "WIFI Password";
+"main_binding_device_wifi_pass_place" = "Please enter password";
+"main_binding_device_wifi_toast" = "Please enter WIFI Name";
+"main_binding_device_wifi_pass_toast" = "Please enter password";
+// 设备详情
+"main_deviceInfo_title" = "Device Details";
+"main_deviceInfo_record" = "Switch Record";
+"main_deviceInfo_deviceId" = "Device ID";
+"main_deviceInfo_state" = "Gate magnetic state";
+"main_deviceInfo_wifi" = "WIFI name";
+"main_deviceInfo_dianchi" = "Battery";
+"main_deviceInfo_reset" = "Reconfigure WIFI";
+"main_deviceInfo_delete" = "Unbind device";
+"main_deviceInfo_on" = "on";
+"main_deviceInfo_off" = "off";
+"main_deviceInfo_high_battery" = "High battery";
+"main_deviceInfo_low_battery" = "Low battery";
+// 设备详情-解绑设备弹窗
+"unbind_device_tip" = "Do you want to unbind the device?";
+
+
+
+// 情景-首页
+"tabbar_scene" = "mode";
+"scene_delete_tip" = "Are you sure you want to delete?";
+"scene_edit" = "Set Mode";
+// 情景-修改情景-按次播放子页面
+"scene_edit_count" = "Play per view";
+"scene_edit_name_place" = "Please enter name";
+"scene_edit_scene_name" = "Mode name";
+"scene_edit_choose_time" = "Select date";
+"scene_edit_device_name" = "device name";
+"scene_edit_play_count" = "Playback count";
+"scene_edit_choose_voice" = "Select voice";
+"scene_edit_scene_name_tip" = "Please enter the name of the mode";
+"scene_edit_choose_time_tip" = "Please select date";
+"scene_edit_choose_voice_tip" = "Please select a voice";
+// 情景-修改情景-定时播放子页面
+"scene_edit_time" = "Timed playback";
+"scene_edit_week" = "Repeat playback";
+"scene_edit_start" = "Start time";
+"scene_edit_end" = "End time";
+"scene_edit_week_tip" = "Please select a Repeat time";
+"scene_edit_start_tip" = "Please select a start time";
+"scene_edit_end_tip" = "Please select the end time";
+// 情景-选择语音页面
+"scene_edit_record" = "Record";
+
+
+
+// 语音-首页
+"tabbar_yuyin" = "Voice";
+"yuyin_recommend" = "Recommend";
+"yuyin_hot" = "Popular";
+"voice_play" = "Play";
+"voice_pause" = "Pause";
+"voice_count_unit" = "times";
+
+
+// 通用-首页
+"tabbar_tongyong" = "General";
+"me_logout_tip" = "Do you want to logout?";
+// 通用-设置页面
+"me_setting" = "Settings";
+//"change_password_title" = "修改密码";
+"change_password_title" = "Change password";
+// 通用-关于页面
+"me_about" = "About";
+"me_about_version" = "Firmware Version";
+"me_about_agreement" = "Service Agreement";
+"me_about_policy" = "Privacy Policy";
+"me_about_user_manual" = "Instructions";
+// 通用-关于-固件更新页面
+"me_about_update_title" = "Update Description";
+// 通用-客服反馈页面
+"me_feedback" = "Feedback";
+"me_feedback_title" = "Enter Title";
+"me_feedback_content" = "Enter Content";
+"me_feedback_tip" = "Please enter content or select an image";
+
+"week1" = "Monday";
+"week2" = "Tuesday";
+"week3" = "Wednesday";
+"week4" = "Thursday";
+"week5" = "Friday";
+"week6" = "Saturday";
+"week7" = "Sunday";
+
+"logout" = "Delete Account";
+"logout_toast" = "Do you want to delete the account？";

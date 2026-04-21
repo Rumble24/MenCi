@@ -1,0 +1,13 @@
+/* 
+  InfoPlist.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/12/6.
+  
+*/
+CFBundleDisplayName = "語音門磁";
+NSLocationAlwaysAndWhenInUseUsageDescription = "此應用程式使用位置權限來取得目前連接的Wi-Fi資訊。此應用程式不收集，儲存或記錄任何位置資料。";
+NSLocationAlwaysUsageDescription = "此應用程式使用位置權限來取得目前連接的Wi-Fi資訊。此應用程式不會收集，儲存或記錄任何位置資料。";
+NSLocationWhenInUseUsageDescription = "此應用程式使用位置權限來取得目前連接的Wi-Fi資訊。此應用程式不會收集，儲存或記錄任何位置資料。";
+NSBluetoothAlwaysUsageDescription = "此應用程式使用藍牙與裝置通信，此應用程式不會收集、儲存或記錄任何透過藍牙通訊的資料";
+NSBluetoothPeripheralUsageDescription = "此應用程式使用藍牙與裝置通信，此應用程式不會收集、儲存或記錄任何透過藍牙通訊的資料";

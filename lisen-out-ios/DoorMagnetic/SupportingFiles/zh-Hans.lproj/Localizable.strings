@@ -1,0 +1,194 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_yes" = "确定";
+"comm_no" = "取消";
+"comm_success" = "成功";
+"comm_failure" = "失败";
+"comm_delete" = "删除";
+
+// 登录页面
+"login_mobile_login" = "手机号登录";
+"login_mobile_num" = "手机号(仅限中国区域)";
+"login_mobile_code" = "验证码";
+"login_get_code" = "获取验证码";
+"login_login" = "登录";
+"register_title" = "注册";
+"register_phone_or_email" = "手机号/邮箱";
+"login_password_placeholder" = "请输入密码";
+"login_forget_password" = "忘记密码";
+"login_phone_title" = "手机号登录";
+"login_password_title" = "密码登录";
+"login_read_and_agree" = "我已阅读并同意 ";
+"login_privacy_policy" = "《隐私政策》";
+"login_and" = " 及 ";
+"login_user_agreement" = "《用户协议》";
+"login_selected_agreement_toast" = "请同意《隐私政策》和 《用户协议》";
+"login_reget_code" = "重新发送";
+"login_mobile_num_toast" = "请输入手机号";
+"login_mobile_code_toast" = "请输入验证码";
+"login_mobile_num_correct_toast" = "请输入正确的账号";
+"login_toast_fail" = "登录失败";
+// 注册页面
+"register_password_ensure" = "密码确认";
+"register_account_toast" = "请输入用户名";
+"register_password_toast" = "两次密码不一样";
+"register_password_count_toast" = "密码长度为5-20位";
+
+
+// 首页门磁
+"tabbar_menci" = "门磁";
+"main_add_device" = "添加设备";
+"main_center_title" = "我的设备";
+"main_weather" = "天气";
+"main_alarm" = "告警";
+"main_quick_recording" = "快捷录音";
+"main_alarm_tip" = "使用告警模式情况下，其他语音设置将暂时失效";
+"main_alarm_close_tip" = "请关闭告警模式，在进行操作";
+"main_recording_close_tip" = "请关闭快捷录音，在进行操作";
+"main_recording" = "录音";
+"main_recording_tip" = "使用快捷录音模式情况下，其他语音设置将暂时失效";
+// 首页-选择地址弹窗
+"address_pop_address" = "请选择地址：";
+"address_pop_count" = "请选择次数：";
+// 首页-选择时间弹窗
+"time_pop_start" = "开始时间：";
+"time_pop_end" = "结束时间：";
+// 首页-选择录音弹窗
+"record_pop_history" = "历史录音";
+"record_pop_again" = "重新录音";
+"record_pop_close" = "关闭";
+"record_pop_save" = "保存";
+"record_pop_tip" = "长按录制语音";
+
+// 添加设备-搜索设备提示页面
+"main_binding_device" = "绑定设备";
+"main_binding_condition1_1" = "1.请确认打开手机";
+"main_binding_condition1_2" = "蓝牙";
+"main_binding_condition1_3" = "及连接";
+"main_binding_condition1_4" = "2.4GWIFI网络。(如下图所示WIFI名称不带\"_5G\"为2.4G网略)";
+"main_binding_condition2_1" = "2.请长按设备上的按键";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "使蓝灯亮起，唤醒设备。(等待配网时长3分钟)";
+"main_binding_condition3_1" = "3.请点击下方";
+"main_binding_condition3_2" = "搜索设备";
+"main_binding_condition3_3" = "按钮进行设备配网。";
+"main_search_device" = "搜索设备";
+"main_search_device_success" = "搜索设备成功";
+
+"main_search_bluetooth_fail" = "蓝牙连接失败";
+"main_search_searching" = "搜索中...";
+"main_search_open_bluetooth_tip" = "请打开蓝牙";
+"main_search_no_address_tip" = "没有获取到地理位置权限";
+// 添加设备-绑定设备
+"main_device_connecting" = "设备连接中...";
+"main_device_bingding" = "设备绑定中...";
+"main_device_bingding_noimsi" = "没有获取到imsi";
+"main_device_bingding_fail" = "设备绑定成功";
+"main_device_bingding_success" = "设备绑定失败";
+// 添加设备-搜索失败弹窗
+"main_search_device_fail" = "搜索失败";
+"main_search_device_fail_subtitle" = "未检测到设备";
+"main_search_device_again" = "重新搜索";
+// 添加设备-绑定设备页面
+"main_device_binding_fail" = "绑定失败";
+"main_device_binding_fail_subtitle" = "WIFI密码错误";
+"main_device_binding_again" = "重新绑定";
+"main_binding_device_name" = "设备名称";
+"main_binding_device_name_place" = "请为您的设备命名";
+"main_binding_device_wifi_name" = "WiFi名称";
+"main_binding_device_wifi_name_sub" = "（请选择2.4GWIFI)";
+"main_binding_device_wifi_pass" = "WIFI密码";
+"main_binding_device_wifi_pass_place" = "输入您的密码";
+"main_binding_device_wifi_toast" = "请输入WiFi名称";
+"main_binding_device_wifi_pass_toast" = "请输入WIFI密码";
+// 设备详情
+"main_deviceInfo_title" = "设备详情";
+"main_deviceInfo_record" = "开关记录";
+"main_deviceInfo_deviceId" = "设备ID";
+"main_deviceInfo_state" = "门磁状态";
+"main_deviceInfo_wifi" = "WIFI名称";
+"main_deviceInfo_dianchi" = "电池";
+"main_deviceInfo_reset" = "重新配网";
+"main_deviceInfo_delete" = "解绑设备";
+"main_deviceInfo_on" = "启用";
+"main_deviceInfo_off" = "未启用";
+"main_deviceInfo_high_battery" = "高电量";
+"main_deviceInfo_low_battery" = "低电量";
+// 设备详情-解绑设备弹窗
+"unbind_device_tip" = "是否解绑设备？";
+
+
+
+// 情景-首页
+"tabbar_scene"="模式";
+"scene_delete_tip" = "您确定要删除吗？";
+"scene_edit"="设置模式";
+// 情景-修改情景-按次播放子页面
+"scene_edit_count" = "按次播放";
+"scene_edit_name_place" = "请输入";
+"scene_edit_scene_name" = "模式名称";
+"scene_edit_choose_time" = "选择日期";
+"scene_edit_device_name" = "设备名称";
+"scene_edit_play_count" = "播放次数";
+"scene_edit_choose_voice" = "选择语音";
+"scene_edit_scene_name_tip" = "请输入模式名称";
+"scene_edit_choose_time_tip" = "选择日期时间";
+"scene_edit_choose_voice_tip" = "请选择语音";
+// 情景-修改情景-定时播放子页面
+"scene_edit_time" = "定时播放";
+"scene_edit_week" = "重复播放";
+"scene_edit_start" = "开始时间";
+"scene_edit_end" = "结束时间";
+"scene_edit_week_tip" = "请选择重复时间";
+"scene_edit_start_tip" = "请选择开始时间";
+"scene_edit_end_tip" = "请选择结束时间";
+// 情景-选择语音页面
+"scene_edit_record" = "录音";
+
+
+
+// 语音-首页
+"tabbar_yuyin" = "语音";
+"yuyin_recommend" = "最新推荐";
+"yuyin_hot" = "热门";
+"voice_play" = "一键试听";
+"voice_pause" = "暂停";
+"voice_count_unit" = "次";
+
+
+// 通用-首页
+"tabbar_tongyong" = "通用";
+"me_logout_tip" = "是否退出登录?";
+// 通用-设置页面
+"me_setting" = "设置";
+"change_password_title" = "修改密码";
+// 通用-关于页面
+"me_about" = "关于";
+"me_about_version" = "固件版本";
+"me_about_agreement" = "服务协议";
+"me_about_policy" = "隐私政策";
+"me_about_user_manual" = "使用说明";
+// 通用-关于-固件更新页面
+"me_about_update_title" = "更新说明";
+// 通用-客服反馈页面
+"me_feedback" = "问题反馈";
+"me_feedback_title" = "填写标题";
+"me_feedback_content" = "填写正文";
+"me_feedback_tip" = "请输入内容，或选择图片";
+
+"week1" = "星期一";
+"week2" = "星期二";
+"week3" = "星期三";
+"week4" = "星期四";
+"week5" = "星期五";
+"week6" = "星期六";
+"week7" = "星期日";
+
+"logout" = "注销账号";
+"logout_toast" = "是否注销账号？";

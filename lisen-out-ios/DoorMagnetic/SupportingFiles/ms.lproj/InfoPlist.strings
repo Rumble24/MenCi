@@ -1,0 +1,13 @@
+/* 
+  InfoPlist.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/12/6.
+  
+*/
+CFBundleDisplayName = "LisenOut";
+NSLocationAlwaysAndWhenInUseUsageDescription = "Apl ini menggunakan kebenaran lokasi untuk mendapatkan maklumat Wi-Fi yang disambungkan pada masa ini. Apl ini tidak mengumpul, menyimpan atau log sebarang data lokasi.";
+NSLocationAlwaysUsageDescription = "Apl ini menggunakan kebenaran lokasi untuk mendapatkan maklumat Wi-Fi yang disambungkan pada masa ini. Apl ini tidak mengumpul, menyimpan atau log sebarang data lokasi.";
+NSLocationWhenInUseUsageDescription = "Apl ini menggunakan kebenaran lokasi untuk mendapatkan maklumat Wi-Fi yang disambungkan pada masa ini. Apl ini tidak mengumpul, menyimpan atau log sebarang data lokasi.";
+NSBluetoothAlwaysUsageDescription = "Aplikasi ini menggunakan Bluetooth untuk berkomunikasi dengan peranti. Aplikasi ini tidak mengumpul, menyimpan atau log sebarang data yang dikomunikasikan melalui Bluetooth";
+NSBluetoothPeripheralUsageDescription = "Aplikasi ini menggunakan Bluetooth untuk berkomunikasi dengan peranti. Aplikasi ini tidak mengumpul, menyimpan atau log sebarang data yang dikomunikasikan melalui Bluetooth";

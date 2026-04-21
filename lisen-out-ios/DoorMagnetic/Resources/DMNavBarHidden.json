@@ -1,0 +1,6 @@
+[
+    "DMLoginController",
+    "DMRegisterController",
+    "DMPasswordController",
+    "DMWebViewController"
+]

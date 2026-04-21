@@ -1,0 +1,193 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_yes" = "Подтверждать";
+"comm_no" = "Отмена";
+"comm_success" = "Успех";
+"comm_failure" = "Сбой";
+"comm_delete" = "Удалить";
+
+// страница авторизации
+"login_mobile_login" = "Войти по номеру мобильного телефона";
+"login_mobile_num" = "Номер мобильного телефона (только в Китае)";
+"login_mobile_code" = "Код подтверждения";
+"login_get_code" = "Получить код подтверждения";
+"login_login" = "Войти";
+"register_title" = "Зарегистрироваться";
+"register_phone_or_email" = "Номер мобильного телефона/адрес электронной почты";
+"login_password_placeholder" = "Пожалуйста, введите свой пароль";
+"login_forget_password" = "Забыли пароль";
+"login_phone_title" = "Войти по номеру мобильного телефона";
+"login_password_title" = "Вход с паролем";
+"login_read_and_agree" = "Я прочитал и согласен";
+"login_privacy_policy" = "Политика конфиденциальности";
+"login_and" = "и";
+"login_user_agreement" = "\"Пользовательское соглашение\"";
+"login_selected_agreement_toast" = "Пожалуйста, примите «Политику конфиденциальности» и «Пользовательское соглашение»»";
+"login_reget_code" = "Отправить повторно";
+"login_mobile_num_toast" = "Пожалуйста, введите номер вашего мобильного телефона";
+"login_mobile_code_toast" = "Пожалуйста, введите код подтверждения";
+"login_mobile_num_correct_toast" = "Введите правильный счет";
+"login_toast_fail" = "Не удалось войти в систему";
+// страница регистрации
+"register_password_ensure" = "Подтверждение пароля";
+"register_account_toast" = "Пожалуйста, введите имя пользователя";
+"register_password_toast" = "Пароли дважды разные";
+"register_password_count_toast" = "Длина пароля – 5–20 символов";
+
+// Датчик домашней двери
+"tabbar_menci" = "Датчик двери";
+"main_add_device" = "устройство";////////////lf
+"main_center_title" = "Мое устройство";
+"main_weather" = "Погода";
+"main_alarm" = "Тревога";
+"main_quick_recording" = "Быстрая запись";
+"main_alarm_tip" = "При использовании режима будильника другие голосовые настройки будут временно недействительны";
+"main_alarm_close_tip" = "Пожалуйста, закройте режим тревоги и продолжите операцию";
+"main_recording_close_tip" = "Пожалуйста, закройте быструю запись, прежде чем продолжить";
+"main_recording" = "Запись";
+"main_recording_tip" = "При использовании режима быстрой записи другие настройки голоса будут временно недействительны";
+//Всплывающее окно выбора адреса домашней страницы
+"address_pop_address" = "Пожалуйста, выберите адрес:";
+"address_pop_count" = "Пожалуйста, выберите количество раз:";
+//Всплывающее окно выбора времени на домашней странице
+"time_pop_start" = "Время начала:";
+"time_pop_end" = "Время окончания:";
+//Всплывающее окно выбора записи на домашней странице
+"record_pop_history" = "Запись истории";
+"record_pop_again" = "Перезаписать";
+"record_pop_close" = "Закрыть";
+"record_pop_save" = "сохранить";
+"record_pop_tip" = "Длительное нажатие для записи голоса";
+
+//Добавляем страницу подсказки для поиска устройства
+"main_binding_device" = "Устройство привязки";
+"main_binding_condition1_1" = "1. Пожалуйста, подтвердите включение телефона";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "И соединение";
+"main_binding_condition1_4" = "Сеть 2.4GWIFI. (Как показано на рисунке ниже, имя WIFI без \"_5G\" представляет собой сеть 2.4G)";
+"main_binding_condition2_1" = "2. Нажмите кнопку на датчике двери";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Включите синий индикатор и выведите устройство из режима сна.";
+"main_binding_condition3_1" = "3. Нажмите кнопку ниже,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "cоздание сети оборудования.";
+"main_search_device" = "Найти устройство";
+"main_search_device_success" = "Найти устройство успешно";
+
+"main_search_bluetooth_fail" = "Не удалось подключиться к Bluetooth";
+"main_search_searching" = "Ищем...";
+"main_search_open_bluetooth_tip" = "Пожалуйста, включите Bluetooth";
+"main_search_no_address_tip" = "Разрешение на географическое местоположение не получено";
+//Добавляем устройство привязки устройства
+"main_device_connecting" = "Подключение устройства...";
+"main_device_bingding" = "Привязка устройства...";
+"main_device_bingding_noimsi" = "Imsi не получен";
+"main_device_bingding_fail" = "Привязка устройства выполнена успешно";
+"main_device_bingding_success" = "Не удалось привязать устройство";
+//Добавляем всплывающее окно с ошибкой поиска устройства
+"main_search_device_fail" = "Поиск не удался";
+"main_search_device_fail_subtitle" = "Устройство не обнаружено";
+"main_search_device_again" = "Искать еще раз";
+//Добавляем страницу устройства с привязкой к устройству
+"main_device_binding_fail" = "Привязка не удалась";
+"main_device_binding_fail_subtitle" = "Неверный пароль WIFI";
+"main_device_binding_again" = "Перепривязка";
+"main_binding_device_name" = "Имя устройства";
+"main_binding_device_name_place" = "Назовите свое устройство";
+"main_binding_device_wifi_name" = "Имя Wi-Fi";
+"main_binding_device_wifi_name_sub" = "(Выберите 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "Пароль WIFI";
+"main_binding_device_wifi_pass_place" = "Введите пароль";
+"main_binding_device_wifi_toast" = "Пожалуйста, введите имя Wi-Fi";
+"main_binding_device_wifi_pass_toast" = "Пожалуйста, введите пароль WIFI";
+//Сведения об устройстве
+"main_deviceInfo_title" = "Сведения об устройстве";
+"main_deviceInfo_record" = "Переключить запись";
+"main_deviceInfo_deviceId" = "Идентификатор устройства";
+"main_deviceInfo_state" = "Состояние датчика двери";
+"main_deviceInfo_wifi" = "Имя WIFI";
+"main_deviceInfo_dianchi" = "Батарея";
+"main_deviceInfo_reset" = "Реконфигурация сети";
+"main_deviceInfo_delete" = "Отвязать устройство";
+"main_deviceInfo_on" = "включено";
+"main_deviceInfo_off" = "выключено";
+"main_deviceInfo_high_battery" = "Разряд батареи";
+"main_deviceInfo_low_battery" = "Низкий заряд батареи";
+//Сведения об устройстве-Всплывающее окно «Отвязать устройство»
+"unbind_device_tip" = "Отвязать устройство?";
+
+
+
+// Домашняя страница сценария
+"tabbar_scene" = "режим";
+"scene_delete_tip" = "Вы уверены, что хотите удалить?";
+"scene_edit" = "Установить режим";
+// Подстраница изменения сценария с оплатой за просмотр
+"scene_edit_count" = "Плата за просмотр";
+"scene_edit_name_place" = "Пожалуйста, введите";
+"scene_edit_scene_name" = "имя схемы";
+"scene_edit_choose_time" = "Выберите дату";
+"scene_edit_device_name" = "Имя устройства";
+"scene_edit_play_count" = "Количество воспроизведений";
+"scene_edit_choose_voice" = "Выбрать голос";
+"scene_edit_scene_name_tip" = "Пожалуйста, введите название режима";
+"scene_edit_choose_time_tip" = "Выберите дату и время";
+"scene_edit_choose_voice_tip" = "Пожалуйста, выберите голос";
+// Подстраница воспроизведения по сценарию, изменяющая сценарий
+"scene_edit_time" = "воспроизведение по расписанию";
+"scene_edit_week" = "Повторить воспроизведение";
+"scene_edit_start" = "Время начала";
+"scene_edit_end" = "Время окончания";
+"scene_edit_week_tip" = "Пожалуйста, выберите время повтора";
+"scene_edit_start_tip" = "Пожалуйста, выберите время начала";
+"scene_edit_end_tip" = "Пожалуйста, выберите время окончания";
+// Голосовая страница выбора сценария
+"scene_edit_record" = "Запись";
+
+
+
+// Голосовая домашняя страница
+"tabbar_yuyin" = "Голос";
+"yuyin_recommend" = "рекомендуется";
+"yuyin_hot" = "Горячо";
+"voice_play" = "играть";
+"voice_pause" = "Пауза";
+"voice_count_unit" = "раз";
+
+
+// Основная домашняя страница
+"tabbar_tongyong" = "Общие";
+"me_logout_tip" = "Выйти из системы?";
+// Страница общих настроек
+"me_setting" = "настройка";
+"change_password_title" = "Изменить пароль";
+// Страница «Общая информация»
+"me_about" = "О нас";////////////lf
+"me_about_version" = "Версия прошивки";
+"me_about_agreement" = "Соглашение об оказании услуг";
+"me_about_policy" = "Политика конфиденциальности";
+"me_about_user_manual" = "Инструкция по использованию";
+// Страница обновления «Общая информация»
+"me_about_update_title" = "Обновить описание";
+// Страница обратной связи со службой поддержки обычных клиентов
+"me_feedback" = "Отзыв о проблеме";
+"me_feedback_title" = "Введите заголовок";
+"me_feedback_content" = "Заполните текст";
+"me_feedback_tip" = "Введите содержимое или выберите изображение";
+
+"week1" = "Понедельник";
+"week2" = "Вторник";
+"week3" = "Среда";
+"week4" = "Четверг";
+"week5" = "Пятница";
+"week6" = "Суббота";
+"week7" = "Воскресенье";
+
+"logout" = "Удалить почту";
+"logout_toast" = "Удалить аккаунт？";

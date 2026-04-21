@@ -1,0 +1,13 @@
+/* 
+  InfoPlist.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/12/6.
+  
+*/
+CFBundleDisplayName = "LisenOut";
+NSLocationAlwaysAndWhenInUseUsageDescription = "Questa app utilizza le autorizzazioni di posizione per ottenere informazioni sulla rete Wi-Fi attualmente connessa. Questa app non raccoglie, memorizza o registra alcun dato sulla posizione.";
+NSLocationAlwaysUsageDescription = "Questa app utilizza le autorizzazioni di posizione per ottenere informazioni sulla rete Wi-Fi attualmente connessa. Questa app non raccoglie, memorizza o registra alcun dato sulla posizione.";
+NSLocationWhenInUseUsageDescription = "Questa app utilizza le autorizzazioni di posizione per ottenere informazioni sulla rete Wi-Fi attualmente connessa. Questa app non raccoglie, memorizza o registra alcun dato sulla posizione.";
+NSBluetoothAlwaysUsageDescription = "Questa applicazione utilizza Bluetooth per comunicare con il dispositivo. Questa applicazione non raccoglie, memorizza o registra i dati comunicati tramite Bluetooth";
+NSBluetoothPeripheralUsageDescription = "Questa applicazione utilizza Bluetooth per comunicare con il dispositivo. Questa applicazione non raccoglie, memorizza o registra i dati comunicati tramite Bluetooth";

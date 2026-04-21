@@ -1,0 +1,39 @@
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '11.0'
+
+target 'DoorMagnetic' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # 登录
+  pod 'FBSDKLoginKit', '11.1.0'
+  pod 'GoogleSignIn'
+  
+  # 刷新控件
+  pod 'MJRefresh'
+
+  pod 'JXSegmentedView'
+  pod 'JXPagingView/Paging', '2.1.1'
+  
+  # 指使点
+  pod 'JXPageControl'
+  
+  pod 'Kingfisher'
+  pod 'SnapKit'
+
+  pod 'MarqueeLabel','4.3.1'
+  
+  pod 'YYText'
+
+  pod 'IQKeyboardManagerSwift'
+  
+  #网络请求
+  pod 'Alamofire'
+  pod 'HandyJSON'
+  
+  pod 'NVActivityIndicatorView','4.7.0'
+  
+  pod 'HXPHPicker/Picker'
+  #pod `HXPHPicker/Picker/Lite`
+
+end

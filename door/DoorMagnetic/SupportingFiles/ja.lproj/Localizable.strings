@@ -1,0 +1,199 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_yes" = "もちろん";
+"comm_no" = "キャンセル";
+"comm_success" = "成功";
+"comm_failure" = "失敗";
+"comm_delete" = "削除";
+
+// ログインページ
+"login_mobile_login" = "携帯電話番号でログイン";
+"login_mobile_num" = "携帯電話番号 (中国のみ)";
+"login_mobile_code" = "認証コード";
+"login_get_code" = "確認コードを取得";
+"login_login" = "ログイン";
+"register_title" = "登録";
+"register_phone_or_email" = "携帯電話番号/メールアドレス";
+"login_password_placeholder" = "パスワードを入力してください";
+"login_forget_password" = "パスワードを忘れた場合";
+"login_phone_title" = "携帯電話番号でログイン";
+"login_password_title" = "パスワードログイン";
+"login_read_and_agree" = "読んで同意します";
+"login_privacy_policy" = "プライバシー ポリシー";
+"login_and" = "and";
+"login_user_agreement" = "\"ユーザー同意\"";
+"login_selected_agreement_toast" = "「プライバシー ポリシー」と「ユーザー規約」に同意してください。";
+"login_reget_code" = "再送信";
+"login_mobile_num_toast" = "携帯電話番号を入力してください";
+"login_mobile_code_toast" = "確認コードを入力してください";
+"login_mobile_num_correct_toast" = "正しいアカウントを入力してください";
+"login_toast_fail" = "ログインに失敗しました";
+// 登録ページ
+"register_password_ensure" = "パスワードの確認";
+"register_account_toast" = "ユーザー名を入力してください";
+"register_password_toast" = "パスワードが 2 回異なります";
+"register_password_count_toast" = "パスワードの長さは 5 ～ 20 文字です";
+
+
+// ホームドアセンサー
+"tabbar_menci" = "ドアセンサー";
+"main_add_device" = "デバイスを追加";
+"main_center_title" = "私のデバイス";
+"main_weather" = "天気";
+"main_alarm" = "アラーム";
+"main_quick_recording" = "クイック録音";
+"main_alarm_tip" = "アラームモード使用時、他の音声設定は一時的に無効になります";
+"main_alarm_close_tip" = "アラームモードを閉じて操作を続行してください";
+"main_recording_close_tip" = "続行する前にクイック録画を閉じてください";
+"main_recording" = "録音";
+"main_recording_tip" = "クイック録音モードを使用すると、他の音声設定は一時的に無効になります";
+//ホームページ - アドレス選択ポップアップウィンドウ
+"address_pop_address" = "アドレスを選択してください:";
+"address_pop_count" = "回数を選択してください:";
+//ホームページ - 時間を選択するポップアップ ウィンドウ
+"time_pop_start" = "開始時間:";
+"time_pop_end" = "終了時刻:";
+//ホームページ - 録音選択ポップアップウィンドウ
+"record_pop_history" = "履歴の記録";
+"record_pop_again" = "再録音";
+"record_pop_close" = "閉じる";
+"record_pop_save" = "保存";
+"record_pop_tip" = "長押しして音声を録音します";
+
+//デバイス検索デバイス プロンプト ページを追加します
+"main_binding_device" = "バインドデバイス";
+"main_binding_condition1_1" = "1. 電話機の電源をオンにすることを確認してください";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "接続と接続";
+"main_binding_condition1_4" = "2.4GWIFI ネットワーク。(下図に示すように、WIFI 名に \"_5G\" が付いていないものは 2.4G ネットワークです)";
+"main_binding_condition2_1" = "2. ドアセンサーのボタンを押してください";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "青色のライトをオンにし、デバイスをウェイクアップします。";
+"main_binding_condition3_1" = "3. 下のボタンを 押してください,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "設備のネットワーク化を行う。";
+"main_search_device" = "デバイスの検索";
+"main_search_device_success" = "デバイスの検索に成功しました";
+
+"main_search_bluetooth_fail" = "Bluetooth 接続に失敗しました";
+"main_search_searching" = "検索中...";
+"main_search_open_bluetooth_tip" = "Bluetooth をオンにしてください";
+"main_search_no_address_tip" = "地理的位置の許可が取得できませんでした";
+//デバイスバインドデバイスを追加
+"main_device_connecting" = "デバイスを接続中...";
+"main_device_bingding" = "デバイス バインディング...";
+"main_device_bingding_noimsi" = "Imsi が取得できませんでした";
+"main_device_bingding_fail" = "デバイスのバインドに成功しました";
+"main_device_bingding_success" = "デバイスのバインドに失敗しました";
+//デバイス検索失敗ポップアップウィンドウを追加
+"main_search_device_fail" = "検索に失敗しました";
+"main_search_device_fail_subtitle" = "デバイスが検出されませんでした";
+"main_search_device_again" = "再検索";
+//デバイスバインドデバイスページを追加
+"main_device_binding_fail" = "バインドに失敗しました";
+"main_device_binding_fail_subtitle" = "WIFI パスワードが間違っています";
+"main_device_binding_again" = "再バインド";
+"main_binding_device_name" = "デバイス名";
+"main_binding_device_name_place" = "デバイスに名前を付けてください";
+"main_binding_device_wifi_name" = "WiFi 名";
+"main_binding_device_wifi_name_sub" = "(2.4GWIFI を選択してください)";
+"main_binding_device_wifi_pass" = "WIFI パスワード";
+"main_binding_device_wifi_pass_place" = "パスワードを入力してください";
+"main_binding_device_wifi_toast" = "WiFi 名を入力してください";
+"main_binding_device_wifi_pass_toast" = "WIFI パスワードを入力してください";
+//デバイスの詳細
+"main_deviceInfo_title" = "デバイスの詳細";
+"main_deviceInfo_record" = "レコードの切り替え";
+"main_deviceInfo_deviceId" = "デバイス ID";
+"main_deviceInfo_state" = "ドアセンサーのステータス";
+"main_deviceInfo_wifi" = "WIFI 名";
+"main_deviceInfo_dianchi" = "バッテリー";
+"main_deviceInfo_reset" = "ネットワークの再構成";
+"main_deviceInfo_delete" = "デバイスのバインドを解除";
+"main_deviceInfo_on" = "オン";
+"main_deviceInfo_off" = "オフ";
+"main_deviceInfo_high_battery" = "バッテリー残量が多い";
+"main_deviceInfo_low_battery" = "バッテリー残量低下";
+//デバイスの詳細 - デバイスのバインド解除ポップアップ ウィンドウ
+"unbind_device_tip" = "デバイスのバインドを解除しますか?";
+
+
+
+// シナリオ-ホームページ
+"tabbar_scene" = "モード";
+"scene_delete_tip" = "削除してもよろしいですか?";
+"scene_edit" = "モードを設定";
+// シナリオ変更シナリオペイパービューサブページ
+"scene_edit_count" = "ペイパービュー";
+"scene_edit_name_place" = "入力してください";
+"scene_edit_scene_name" = "スキーマ名";
+"scene_edit_choose_time" = "日付を選択してください";
+"scene_edit_device_name" = "デバイス名";
+"scene_edit_play_count" = "再生回数";
+"scene_edit_choose_voice" = "音声を選択";
+"scene_edit_scene_name_tip" = "モード名を入力してください";
+"scene_edit_choose_time_tip" = "日付と時刻を選択してください";
+"scene_edit_choose_voice_tip" = "音声を選択してください";
+// シナリオ変更シナリオ時間指定再生サブページ
+"scene_edit_time" = "スケジュールされた再生";
+"scene_edit_week" = "リピート再生";
+"scene_edit_start" = "開始時間";
+"scene_edit_end" = "終了時間";
+"scene_edit_week_tip" = "繰り返し時間を選択してください";
+"scene_edit_start_tip" = "開始時間を選択してください";
+"scene_edit_end_tip" = "終了時間を選択してください";
+// シナリオ選択ボイスページ
+"scene_edit_record" = "録音";
+
+
+
+// 音声ホームページ
+"tabbar_yuyin" = "音声";
+"yuyin_recommend" = "推奨";
+"yuyin_hot" = "ホット";
+"voice_play" = "再生";
+"voice_pause" = "一時停止";
+"voice_count_unit" = "回";
+
+
+// 一般ホームページ
+"tabbar_tongyong" = "一般";
+"me_logout_tip" = "ログアウトしますか?";
+// 一般設定ページ
+"me_setting" = "設定";
+"change_password_title" = "パスワードを変更";
+// 一般 - 概要ページ
+"me_about" = "について";
+"me_about_version" = "ファームウェアのバージョン";
+"me_about_agreement" = "サービス契約";
+"me_about_policy" = "プライバシー ポリシー";
+"me_about_user_manual" = "使用説明書";
+// 一般的なファームウェア更新ページ
+"me_about_update_title" = "説明を更新";
+// 一般顧客サービスのフィードバック ページ
+"me_feedback" = "問題のフィードバック";
+"me_feedback_title" = "タイトルを入力してください";
+"me_feedback_content" = "テキストを入力します";
+"me_feedback_tip" = "コンテンツを入力するか、画像を選択してください";
+
+"week1" = "月曜日";
+"week2" = "火曜日";
+"week3" = "水曜日";
+"week4" = "木曜日";
+"week5" = "金曜日";
+"week6" = "土曜日";
+"week7" = "日曜日";
+
+"logout" = "アカウントの削除";
+"logout_toast" = "アカウントを削除するかどうか？";
+
+
+
+
+

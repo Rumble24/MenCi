@@ -1,0 +1,200 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_yes" = "확인";
+"comm_no" = "취소";
+"comm_success" = "성공";
+"comm_failure" = "실패";
+"comm_delete" = "삭제";
+
+// 로그인 페이지
+"login_mobile_login" = "휴대폰번호로 로그인";
+"login_mobile_num" = "휴대폰번호(중국에만 해당)";
+"login_mobile_code" = "인증코드";
+"login_get_code" = "인증코드 받기";
+"login_login" = "로그인";
+"register_title" = "등록";
+"register_phone_or_email" = "휴대폰번호/이메일";
+"login_password_placeholder" = "비밀번호를 입력하세요";
+"login_forget_password" = "비밀번호를 잊어버렸습니다";
+"login_phone_title" = "휴대폰번호로 로그인";
+"login_password_title" = "비밀번호 로그인";
+"login_read_and_agree" = "읽었고 동의합니다";
+"login_privacy_policy" = "개인정보 보호정책";
+"login_and" = "그리고";
+"login_user_agreement" = "\"이용약관\"";
+"login_selected_agreement_toast" = "\"개인정보 보호정책\" 및 \"이용약관\"에 동의해주세요";
+"login_reget_code" = "재전송";
+"login_mobile_num_toast" = "휴대폰번호를 입력해주세요";
+"login_mobile_code_toast" = "인증번호를 입력해주세요";
+"login_mobile_num_correct_toast" = "올바른 계정을 입력하십시오";
+"login_toast_fail" = "로그인 실패";
+// 등록 페이지
+"register_password_ensure" = "비밀번호 확인";
+"register_account_toast" = "사용자 이름을 입력하세요";
+"register_password_toast" = "비밀번호가 두 번 다릅니다.";
+"register_password_count_toast" = "비밀번호 길이는 5~20자입니다.";
+
+
+// 집 문 센서
+"tabbar_menci" = "문 센서";
+"main_add_device" = "장치 추가";
+"main_center_title" = "내 장치";
+"main_weather" = "날씨";
+"main_alarm" = "알람";
+"main_quick_recording" = "빠른 녹화";
+"main_alarm_tip" = "알람 모드 사용 시 다른 음성 설정은 일시적으로 무효화됩니다.";
+"main_alarm_close_tip" = "알람 모드를 종료하고 동작을 진행해주세요";
+"main_recording_close_tip" = "빠른 녹화를 종료한 후 진행하세요";
+"main_recording" = "녹음 중";
+"main_recording_tip" = "빠른 녹음 모드 사용 시 다른 음성 설정은 일시적으로 무효화됩니다.";
+//홈페이지-주소 선택 팝업창
+"address_pop_address" = "주소를 선택하세요:";
+"address_pop_count" = "횟수를 선택하세요:";
+//홈페이지-시간 선택 팝업창
+"time_pop_start" = "시작 시간:";
+"time_pop_end" = "종료 시간:";
+//홈페이지-녹화 선택 팝업창
+"record_pop_history" = "기록 기록";
+"record_pop_again" = "다시 녹음";
+"record_pop_close" = "닫기";
+"record_pop_save" = "저장";
+"record_pop_tip" = "길게 눌러 음성을 녹음하세요";
+
+//기기 검색 기기 프롬프트 페이지 추가
+"main_binding_device" = "바인딩 장치";
+"main_binding_condition1_1" = "1. 휴대폰 켜기를 확인해주세요";
+"main_binding_condition1_2" = "블루투스";
+"main_binding_condition1_3" = "그리고 연결";
+"main_binding_condition1_4" = "2.4GWIFI 네트워크입니다. (아래 그림과 같이 \"_5G\"가 없는 WIFI 이름은 2.4G 네트워크입니다.)";
+"main_binding_condition2_1" = "2. 출입문 센서 버튼을 눌러주세요";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "파란색 표시등을 켜고 기기를 깨우세요.";
+"main_binding_condition3_1" = "3. 아래 단추 클릭";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "장치 네트워킹 수행.";
+"main_search_device" = "기기 검색";
+"main_search_device_success" = "기기 검색 성공";
+
+"main_search_bluetooth_fail" = "블루투스 연결 실패";
+"main_search_searching" = "검색 중...";
+"main_search_open_bluetooth_tip" = "블루투스를 켜주세요";
+"main_search_no_address_tip" = "지리적 위치 권한을 얻지 못했습니다";
+//장치 바인딩 장치 추가
+"main_device_connecting" = "장치 연결 중...";
+"main_device_bingding" = "장치 바인딩...";
+"main_device_bingding_noimsi" = "Imsi를 획득하지 못했습니다";
+"main_device_bingding_fail" = "장치 바인딩 성공";
+"main_device_bingding_success" = "장치 바인딩 실패";
+//기기 검색 실패 팝업창 추가
+"main_search_device_fail" = "검색 실패";
+"main_search_device_fail_subtitle" = "장치가 감지되지 않음";
+"main_search_device_again" = "다시 검색";
+//장치 바인딩 장치 페이지 추가
+"main_device_binding_fail" = "바인딩 실패";
+"main_device_binding_fail_subtitle" = "잘못된 WIFI 비밀번호";
+"main_device_binding_again" = "재바인딩";
+"main_binding_device_name" = "장치 이름";
+"main_binding_device_name_place" = "기기 이름을 지정해주세요";
+"main_binding_device_wifi_name" = "WiFi 이름";
+"main_binding_device_wifi_name_sub" = "(2.4GWIFI를 선택하세요)";
+"main_binding_device_wifi_pass" = "WIFI 비밀번호";
+"main_binding_device_wifi_pass_place" = "비밀번호를 입력하세요";
+"main_binding_device_wifi_toast" = "WiFi 이름을 입력하세요";
+"main_binding_device_wifi_pass_toast" = "WIFI 비밀번호를 입력해주세요";
+
+//장치 세부정보
+"main_deviceInfo_title" = "장치 세부정보";
+"main_deviceInfo_record" = "기록 전환";
+"main_deviceInfo_deviceId" = "장치 ID";
+"main_deviceInfo_state" = "문 센서 상태";
+"main_deviceInfo_wifi" = "WIFI 이름";
+"main_deviceInfo_dianchi" = "배터리";
+"main_deviceInfo_reset" = "네트워크 재구성";
+"main_deviceInfo_delete" = "장치 바인딩 해제";
+"main_deviceInfo_on" = "켜기";
+"main_deviceInfo_off" = "꺼짐";
+"main_deviceInfo_high_battery" = "배터리 높음";
+"main_deviceInfo_low_battery" = "배터리 부족";
+//기기 세부정보-기기 바인딩 해제 팝업창
+"unbind_device_tip" = "장치 바인딩을 해제하시겠습니까?";
+
+
+
+// 시나리오-홈페이지
+"tabbar_scene" = "모드";
+"scene_delete_tip" = "정말 삭제하시겠습니까?";
+"scene_edit" = "모드 설정";
+// 시나리오 수정 시나리오별 유료 하위 페이지
+"scene_edit_count" = "시청당지불";
+"scene_edit_name_place" = "입력해주세요";
+"scene_edit_scene_name" = "스키마 이름";
+"scene_edit_choose_time" = "날짜 선택";
+"scene_edit_device_name" = "장치 이름";
+"scene_edit_play_count" = "재생 횟수";
+"scene_edit_choose_voice" = "음성 선택";
+"scene_edit_scene_name_tip" = "모드 이름을 입력해주세요";
+"scene_edit_choose_time_tip" = "날짜 및 시간 선택";
+"scene_edit_choose_voice_tip" = "음성을 선택해주세요";
+// 시나리오 수정 시나리오 시간 재생 하위 페이지
+"scene_edit_time" = "예약 재생";
+"scene_edit_week" = "반복재생";
+"scene_edit_start" = "시작 시간";
+"scene_edit_end" = "종료 시간";
+"scene_edit_week_tip" = "반복 시간을 선택해주세요";
+"scene_edit_start_tip" = "시작 시간을 선택하세요";
+"scene_edit_end_tip" = "종료시간을 선택해주세요";
+// 시나리오 선택 음성 페이지
+"scene_edit_record" = "녹화 중";
+
+
+
+// 음성 홈 페이지
+"tabbar_yuyin" = "음성";
+"yuyin_recommend" = "추천";
+"yuyin_hot" = "뜨거움";
+"voice_play" = "재생";
+"voice_pause" = "일시중지";
+"voice_count_unit" = "회";
+
+
+// 일반 홈 페이지
+"tabbar_tongyong" = "일반";
+"me_logout_tip" = "로그아웃하시겠습니까?";
+// 일반 설정 페이지
+"me_setting" = "설정";
+"change_password_title" = "비밀번호 변경";
+// 일반-정보 페이지
+"me_about" = "정보";
+"me_about_version" = "펌웨어 버전";
+"me_about_agreement" = "서비스 계약";
+"me_about_policy" = "개인정보 보호정책";
+"me_about_user_manual" = "사용 지침";
+// 펌웨어 업데이트 정보 페이지 일반
+"me_about_update_title" = "설명 업데이트";
+// 일반-고객 서비스 피드백 페이지
+"me_feedback" = "문제 피드백";
+"me_feedback_title" = "제목을 입력하세요";
+"me_feedback_content" = "텍스트를 입력하세요";
+"me_feedback_tip" = "내용을 입력하거나 사진을 선택해주세요";
+
+"week1" = "월요일";
+"week2" = "화요일";
+"week3" = "수요일";
+"week4" = "목요일";
+"week5" = "금요일";
+"week6" = "토요일";
+"week7" = "일요일";
+
+"logout" = "계정 삭제";
+"logout_toast" = "계정 삭제 여부？";
+
+
+
+
+

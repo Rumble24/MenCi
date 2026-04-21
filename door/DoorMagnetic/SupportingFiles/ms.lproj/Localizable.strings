@@ -1,0 +1,198 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "Batal";
+"comm_yes" = "Sahkan";
+"comm_success" = "Berjaya";
+"comm_failure" = "Kegagalan";
+"comm_delete" = "Padam";
+
+// halaman log masuk
+"login_mobile_login" = "Log masuk dengan nombor telefon mudah alih";
+"login_mobile_num" = "Nombor telefon mudah alih (hanya di China)";
+"login_mobile_code" = "Kod pengesahan";
+"login_get_code" = "Dapatkan kod pengesahan";
+"login_login" = "Log Masuk";
+"register_title" = "Daftar";
+"register_phone_or_email" = "Nombor telefon mudah alih/e-mel";
+"login_password_placeholder" = "Sila masukkan kata laluan anda";
+"login_forget_password" = "Terlupa kata laluan";
+"login_phone_title" = "Log masuk dengan nombor telefon mudah alih";
+"login_password_title" = "Log masuk kata laluan";
+"login_read_and_agree" = "Saya telah membaca dan bersetuju";
+"login_privacy_policy" = "Dasar Privasi";
+"login_and" = "dan";
+"login_user_agreement" = "\"Perjanjian Pengguna\"";
+"login_selected_agreement_toast" = "Sila bersetuju menerima \"Dasar Privasi\" dan \"Perjanjian Pengguna\"";
+"login_reget_code" = "Hantar semula";
+"login_mobile_num_toast" = "Sila masukkan nombor telefon mudah alih anda";
+"login_mobile_code_toast" = "Sila masukkan kod pengesahan";
+"login_mobile_num_correct_toast" = "Sila masukkan akaun yang betul";
+"login_toast_fail" = "Log masuk gagal";
+// halaman pendaftaran
+"register_password_ensure" = "Pengesahan kata laluan";
+"register_account_toast" = "Sila masukkan nama pengguna";
+"register_password_toast" = "Kata laluan berbeza dua kali";
+"register_password_count_toast" = "Panjang kata laluan ialah 5-20 aksara";
+
+// Sensor pintu rumah
+"tabbar_menci" = "Penderia pintu";
+"main_add_device" = "Tambah peranti";
+"main_center_title" = "Peranti saya";
+"main_weather" = "Cuaca";
+"main_alarm" = "Penggera";
+"main_quick_recording" = "Rakaman Pantas";
+"main_alarm_tip" = "Apabila menggunakan mod penggera, tetapan suara lain akan menjadi tidak sah buat sementara waktu";
+"main_alarm_close_tip" = "Sila tutup mod penggera dan teruskan operasi";
+"main_recording_close_tip" = "Sila tutup rakaman pantas sebelum meneruskan";
+"main_recording" = "Rakaman";
+"main_recording_tip" = "Apabila menggunakan mod rakaman pantas, tetapan suara lain akan menjadi tidak sah buat sementara waktu";
+//Tetingkap pop timbul alamat pilih halaman utama
+"address_pop_address" = "Sila pilih alamat:";
+"address_pop_count" = "Sila pilih bilangan kali:";
+//Tetingkap pop timbul masa pilih halaman utama
+"time_pop_start" = "Masa mula:";
+"time_pop_end" = "Masa tamat:";
+//Tetingkap pop timbul rakaman pilih halaman utama
+"record_pop_history" = "Rakaman sejarah";
+"record_pop_again" = "Rakam semula";
+"record_pop_close" = "Tutup";
+"record_pop_save" = "simpan";
+"record_pop_tip" = "Tekan lama untuk merakam suara";
+
+//Tambah halaman gesaan peranti carian peranti
+"main_binding_device" = "Peranti pengikat";
+"main_binding_condition1_1" = "1. Sila sahkan untuk menghidupkan telefon";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "Dan sambungan";
+"main_binding_condition1_4" = "Rangkaian 2.4GWIFI. (Seperti yang ditunjukkan dalam rajah di bawah, nama WIFI tanpa \"_5G\" ialah rangkaian 2.4G)";
+"main_binding_condition2_1" = "2. Sila tekan butang pada sensor pintu";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Hidupkan lampu biru dan bangunkan peranti.";
+"main_binding_condition3_1" = "3. Klik pada butang di bawah,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "lakukan distribusi rangkaian peralatan.";
+"main_search_device" = "Cari peranti";
+"main_search_device_success" = "Berjaya mencari peranti";
+
+"main_search_bluetooth_fail" = "Sambungan Bluetooth gagal";
+"main_search_searching" = "Mencari...";
+"main_search_open_bluetooth_tip" = "Sila hidupkan Bluetooth";
+"main_search_no_address_tip" = "Kebenaran lokasi geografi tidak diperoleh";
+//Tambah peranti pengikat peranti
+"main_device_connecting" = "Peranti menyambung...";
+"main_device_bingding" = "Pengikatan peranti...";
+"main_device_bingding_noimsi" = "Imsi tidak diperoleh";
+"main_device_bingding_fail" = "Pengikatan peranti berjaya";
+"main_device_bingding_success" = "Pengikatan peranti gagal";
+//Tambah tetingkap pop timbul kegagalan carian peranti
+"main_search_device_fail" = "Carian gagal";
+"main_search_device_fail_subtitle" = "Peranti tidak dikesan";
+"main_search_device_again" = "Cari lagi";
+//Tambah halaman peranti pengikat peranti
+"main_device_binding_fail" = "Pengikatan gagal";
+"main_device_binding_fail_subtitle" = "Kata laluan WIFI salah";
+"main_device_binding_again" = "Mengikat semula";
+"main_binding_device_name" = "Nama peranti";
+"main_binding_device_name_place" = "Sila namakan peranti anda";
+"main_binding_device_wifi_name" = "Nama WiFi";
+"main_binding_device_wifi_name_sub" = "(Sila pilih 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "kata laluan WIFI";
+"main_binding_device_wifi_pass_place" = "Masukkan kata laluan anda";
+"main_binding_device_wifi_toast" = "Sila masukkan nama WiFi";
+"main_binding_device_wifi_pass_toast" = "Sila masukkan kata laluan WIFI";
+//Butiran peranti
+"main_deviceInfo_title" = "Butiran Peranti";
+"main_deviceInfo_record" = "Tukar rekod";
+"main_deviceInfo_deviceId" = "ID Peranti";
+"main_deviceInfo_state" = "Status penderia pintu";
+"main_deviceInfo_wifi" = "Nama WIFI";
+"main_deviceInfo_dianchi" = "Bateri";
+"main_deviceInfo_reset" = "Konfigurasi semula rangkaian";
+"main_deviceInfo_delete" = "Lepaskan peranti";
+"main_deviceInfo_on" = "on";
+"main_deviceInfo_off" = "off";
+"main_deviceInfo_high_battery" = "Bateri tinggi";
+"main_deviceInfo_low_battery" = "Bateri lemah";
+//Butiran peranti-Buat ikatan tetingkap timbul peranti
+"unbind_device_tip" = "Lepaskan peranti?";
+
+
+
+// Halaman Utama Senario
+"tabbar_scene" = "scene";
+"scene_delete_tip" = "您确定要删除吗？";
+"scene_edit" = "Mod Peringatan";
+// Scenario-modify scenario-pay-per-view subpage
+"scene_edit_count" = "Bayar setiap tontonan";
+"scene_edit_name_place" = "Sila masukkan";
+"scene_edit_scene_name" = "nama skema";
+"scene_edit_choose_time" = "Pilih tarikh";
+"scene_edit_device_name" = "Nama peranti";
+"scene_edit_play_count" = "Bilangan mainan";
+"scene_edit_choose_voice" = "Pilih Suara";
+"scene_edit_scene_name_tip" = "Sila masukkan nama mod";
+"scene_edit_choose_time_tip" = "Pilih tarikh dan masa";
+"scene_edit_choose_voice_tip" = "Sila pilih suara";
+// Ubah suai senario subhalaman main balik masa senario
+"scene_edit_time" = "main semula berjadual";
+"scene_edit_week" = "Ulang main";
+"scene_edit_start" = "Masa mula";
+"scene_edit_end" = "Masa tamat";
+"scene_edit_week_tip" = "Sila pilih masa ulangan";
+"scene_edit_start_tip" = "Sila pilih masa mula";
+"scene_edit_end_tip" = "Sila pilih masa tamat";
+// Halaman suara pilihan senario
+"scene_edit_record" = "Rakaman";
+
+
+
+// Halaman Utama Suara
+"tabbar_yuyin" = "Suara";
+"yuyin_recommend" = "disyorkan";
+"yuyin_hot" = "Panas";
+"voice_play" = "play";
+"voice_pause" = "Jeda";
+"voice_count_unit" = "kali";
+
+
+// Halaman Utama-Umum
+"tabbar_tongyong" = "Umum";
+"me_logout_tip" = "Adakah anda mahu log keluar?";
+// Halaman tetapan umum
+"me_setting" = "setting";
+"change_password_title" = "Tukar kata laluan";
+// Halaman Umum-Perihal
+"saya_tentang" = "tentang";
+"me_about_version" = "Versi perisian tegar";
+"me_about_agreement" = "Perjanjian Perkhidmatan";
+"me_about_policy" = "Dasar Privasi";
+"me_about_user_manual" = "Arahan penggunaan";
+// Halaman Kemas Kini Umum-Mengenai-Firmware
+"me_about_update_title" = "Kemas kini perihalan";
+// Halaman maklum balas perkhidmatan pelanggan am
+"me_feedback" = "Maklum Balas Masalah";
+"me_feedback_title" = "Isi tajuk";
+"me_feedback_content" = "Isi teks";
+"me_feedback_tip" = "Sila masukkan kandungan atau pilih gambar";
+
+"week1" = "Isnin";
+"week2" = "Selasa";
+"week3" = "Rabu";
+"week4" = "Khamis";
+"week5" = "Jumaat";
+"week6" = "Sabtu";
+"week7" = "Ahad";
+
+"logout" = "Hapuskan akaun";
+"logout_toast" = "Anda ingin menghapuskan akaun？";
+
+
+
+
+

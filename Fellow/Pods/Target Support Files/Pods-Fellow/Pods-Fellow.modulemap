@@ -1,0 +1,6 @@
+framework module Pods_Fellow {
+  umbrella header "Pods-Fellow-umbrella.h"
+
+  export *
+  module * { export * }
+}

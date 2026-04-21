@@ -1,0 +1,193 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "ยกเลิก";
+"comm_yes" = "ตกลง";
+"comm_success" = "ความสำเร็จ";
+"comm_failure" = "ล้มเหลว";
+"comm_delete" = "ลบ";
+
+//หน้าเข้าสู่ระบบ
+"login_mobile_login" = "เข้าสู่ระบบด้วยหมายเลขโทรศัพท์มือถือ";
+"login_mobile_num" = "หมายเลขโทรศัพท์มือถือ (เฉพาะในจีน)";
+"login_mobile_code" = "รหัสยืนยัน";
+"login_get_code" = "รับรหัสยืนยัน";
+"login_login" = "เข้าสู่ระบบ";
+"register_title" = "ลงทะเบียน";
+"register_phone_or_email" = "หมายเลขโทรศัพท์มือถือ/อีเมล";
+"login_password_placeholder" = "โปรดป้อนรหัสผ่านของคุณ";
+"login_forget_password" = "ลืมรหัสผ่าน";
+"login_phone_title" = "เข้าสู่ระบบด้วยหมายเลขโทรศัพท์มือถือ";
+"login_password_title" = "รหัสผ่านเข้าสู่ระบบ";
+"login_read_and_agree" = "ฉันได้อ่านและยอมรับแล้ว";
+"login_privacy_policy" = "นโยบายความเป็นส่วนตัว";
+"login_and" = "และ";
+"login_user_agreement" = "\"ข้อตกลงผู้ใช้\"";
+"login_selected_agreement_toast" = "โปรดยอมรับ \"นโยบายความเป็นส่วนตัว\" และ \"ข้อตกลงผู้ใช้\"";
+"login_reget_code" = "ส่งอีกครั้ง";
+"login_mobile_num_toast" = "โปรดป้อนหมายเลขโทรศัพท์มือถือของคุณ";
+"login_mobile_code_toast" = "โปรดป้อนรหัสยืนยัน";
+"login_mobile_num_correct_toast" = "กรุณากรอกบัญชีที่ถูกต้อง";
+"login_toast_fail" = "การเข้าสู่ระบบล้มเหลว";
+//หน้าลงทะเบียน
+"register_password_ensure" = "การยืนยันรหัสผ่าน";
+"register_account_toast" = "กรุณากรอกชื่อผู้ใช้";
+"register_password_toast" = "รหัสผ่านแตกต่างกันสองครั้ง";
+"register_password_count_toast" = "รหัสผ่านมีความยาว 5-20 ตัวอักษร";
+
+//เซ็นเซอร์ประตูบ้าน
+"tabbar_menci" = "เซ็นเซอร์ประตู";
+"main_add_device" = "เพิ่มอุปกรณ์";
+"main_center_title" = "อุปกรณ์ของฉัน";
+"main_weather" = "สภาพอากาศ";
+"main_alarm" = "นาฬิกาปลุก";
+"main_quick_recording" = "กำลังบันทึก";
+"main_alarm_tip" = "เมื่อใช้โหมดการปลุก การตั้งค่าเสียงอื่นๆ จะใช้งานไม่ได้ชั่วคราว";
+"main_alarm_close_tip" = "โปรดปิดโหมดการเตือนและดำเนินการดำเนินการต่อไป";
+"main_recording_close_tip" = "โปรดปิดการบันทึกอย่างรวดเร็วก่อนดำเนินการต่อ";
+"main_recording" = "กำลังบันทึก";
+"main_recording_tip" = "เมื่อใช้โหมดบันทึกด่วน การตั้งค่าเสียงอื่นๆ จะไม่ถูกต้องชั่วคราว";
+//หน้าแรก-หน้าต่างป๊อปอัปเลือกที่อยู่
+"address_pop_address" = "โปรดเลือกที่อยู่:";
+"address_pop_count" = "โปรดเลือกจำนวนครั้ง:";
+//หน้าแรก-หน้าต่างป๊อปอัปเลือกเวลา
+"time_pop_start" = "เวลาเริ่มต้น:";
+"time_pop_end" = "เวลาสิ้นสุด:";
+//หน้าแรก-เลือกหน้าต่างป๊อปอัปการบันทึก
+"record_pop_history" = "การบันทึกประวัติ";
+"record_pop_again" = "บันทึกอีกครั้ง";
+"record_pop_close" = "ปิด";
+"record_pop_save" = "บันทึก";
+"record_pop_tip" = "กดค้างไว้เพื่อบันทึกเสียง";
+
+//เพิ่มหน้าพรอมต์อุปกรณ์-ค้นหาอุปกรณ์
+"main_binding_device" = "อุปกรณ์เข้าเล่ม";
+"main_binding_condition1_1" = "1. โปรดยืนยันการเปิดโทรศัพท์";
+"main_binding_condition1_2" = "บลูทูธ";
+"main_binding_condition1_3" = "และการเชื่อมต่อ";
+"main_binding_condition1_4" = "เครือข่าย 2.4GWIFI (ดังแสดงในรูปด้านล่าง ชื่อ WIFI ที่ไม่มี \"_5G\" คือเครือข่าย 2.4G)";
+"main_binding_condition2_1" = "2. โปรดกดปุ่มบนเซ็นเซอร์ประตู";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "เปิดไฟสีน้ำเงินและปลุกอุปกรณ์";
+"main_binding_condition3_1" = "3. คลิกที่ปุ่มด้านล่าง";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "ดำเนินการจัดหาอุปกรณ์";
+"main_search_device" = "ค้นหาอุปกรณ์";
+"main_search_device_success" = "ค้นหาอุปกรณ์สำเร็จ";
+
+"main_search_bluetooth_fail" = "การเชื่อมต่อบลูทูธล้มเหลว";
+"main_search_searching" = "กำลังค้นหา...";
+"main_search_open_bluetooth_tip" = "โปรดเปิดบลูทูธ";
+"main_search_no_address_tip" = "ไม่ได้รับการอนุมัติตำแหน่งทางภูมิศาสตร์";
+//เพิ่มอุปกรณ์ผูกอุปกรณ์
+"main_device_connecting" = "อุปกรณ์กำลังเชื่อมต่อ...";
+"main_device_bingding" = "การเชื่อมโยงอุปกรณ์...";
+"main_device_bingding_noimsi" = "ไม่ได้รับ Imsi";
+"main_device_bingding_fail" = "การเชื่อมโยงอุปกรณ์สำเร็จ";
+"main_device_bingding_success" = "การเชื่อมโยงอุปกรณ์ล้มเหลว";
+//เพิ่มหน้าต่างป๊อปอัปความล้มเหลวในการค้นหาอุปกรณ์
+"main_search_device_fail" = "การค้นหาล้มเหลว";
+"main_search_device_fail_subtitle" = "ตรวจไม่พบอุปกรณ์";
+"main_search_device_again" = "ค้นหาอีกครั้ง";
+//เพิ่มหน้าอุปกรณ์ผูกอุปกรณ์
+"main_device_binding_fail" = "การเชื่อมโยงล้มเหลว";
+"main_device_binding_fail_subtitle" = "รหัสผ่าน WiFi ไม่ถูกต้อง";
+"main_device_binding_again" = "การเชื่อมโยงใหม่";
+"main_binding_device_name" = "ชื่ออุปกรณ์";
+"main_binding_device_name_place" = "โปรดตั้งชื่ออุปกรณ์ของคุณ";
+"main_binding_device_wifi_name" = "ชื่อ WiFi";
+"main_binding_device_wifi_name_sub" = "(โปรดเลือก 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "รหัสผ่าน WiFi";
+"main_binding_device_wifi_pass_place" = "ป้อนรหัสผ่านของคุณ";
+"main_binding_device_wifi_toast" = "โปรดป้อนชื่อ WiFi";
+"main_binding_device_wifi_pass_toast" = "โปรดป้อนรหัสผ่าน WIFI";
+//รายละเอียดอุปกรณ์
+"main_deviceInfo_title" = "รายละเอียดอุปกรณ์";
+"main_deviceInfo_record" = "สลับบันทึก";
+"main_deviceInfo_deviceId" = "รหัสอุปกรณ์";
+"main_deviceInfo_state" = "สถานะเซ็นเซอร์ประตู";
+"main_deviceInfo_wifi" = "ชื่อ WiFi";
+"main_deviceInfo_dianchi" = "แบตเตอรี่";
+"main_deviceInfo_reset" = "การกำหนดค่าเครือข่ายใหม่";
+"main_deviceInfo_delete" = "เลิกผูกอุปกรณ์";
+"main_deviceInfo_on" = "เปิด";
+"main_deviceInfo_off" = "ปิด";
+"main_deviceInfo_high_battery" = "แบตเตอรี่สูง";
+"main_deviceInfo_low_battery" = "แบตเตอรี่เหลือน้อย";
+//รายละเอียดอุปกรณ์-หน้าต่างป๊อปอัปเลิกผูกอุปกรณ์
+"unbind_device_tip" = "เลิกผูกอุปกรณ์";
+
+
+
+// สถานการณ์ - หน้าแรก
+"tabbar_scene" = "โหมด";
+"scene_delete_tip" = "คุณแน่ใจหรือไม่ว่าต้องการลบ";
+"scene_edit" = "ตั้งค่าโหมด";
+// สถานการณ์-แก้ไขสถานการณ์-หน้าย่อยแบบจ่ายต่อการชม
+"scene_edit_count" = "จ่ายต่อการชม";
+"scene_edit_name_place" = "โปรดป้อน";
+"scene_edit_scene_name" = "ชื่อสคีมา";
+"scene_edit_choose_time" = "เลือกวันที่";
+"scene_edit_device_name" = "ชื่ออุปกรณ์";
+"scene_edit_play_count" = "จำนวนการเล่น";
+"scene_edit_choose_voice" = "เลือกเสียง";
+"scene_edit_scene_name_tip" = "โปรดป้อนชื่อโหมด";
+"scene_edit_choose_time_tip" = "เลือกวันที่และเวลา";
+"scene_edit_choose_voice_tip" = "โปรดเลือกเสียง";
+// สถานการณ์แก้ไขหน้าย่อยการเล่นตามกำหนดเวลาของสถานการณ์
+"scene_edit_time" = "ตั้งเวลาการเล่น";
+"scene_edit_week" = "เล่นซ้ำ";
+"scene_edit_start" = "เวลาเริ่มต้น";
+"scene_edit_end" = "เวลาสิ้นสุด";
+"scene_edit_week_tip" = "โปรดเลือกเวลาทำซ้ำ";
+"scene_edit_start_tip" = "โปรดเลือกเวลาเริ่มต้น";
+"scene_edit_end_tip" = "โปรดเลือกเวลาสิ้นสุด";
+// สถานการณ์ - เลือกหน้าเสียง
+"scene_edit_record" = "กำลังบันทึก";
+
+
+
+// โฮมเพจเสียง
+"tabbar_yuyin" = "เสียง";
+"yuyin_recommend" = "แนะนำ";
+"yuyin_hot" = "ร้อนแรง";
+"voice_play" = "เล่น";
+"voice_pause" = "หยุดชั่วคราว";
+"voice_count_unit" = "ครั้ง";
+
+
+// ทั่วไป-หน้าแรก
+"tabbar_tongyong" = "ทั่วไป";
+"me_logout_tip" = "คุณต้องการออกจากระบบหรือไม่";
+// หน้าการตั้งค่าทั่วไป
+"me_setting" = "การตั้งค่า";
+"change_password_title" = "เปลี่ยนรหัสผ่าน";
+// หน้าทั่วไป-เกี่ยวกับ
+"me_about" = "เกี่ยวกับ";
+"me_about_version" = "เวอร์ชันเฟิร์มแวร์";
+"me_about_agreement" = "ข้อตกลงการบริการ";
+"me_about_policy" = "นโยบายความเป็นส่วนตัว";
+"me_about_user_manual" = "คำแนะนำในการใช้งาน";
+// หน้าอัพเดตทั่วไปเกี่ยวกับเฟิร์มแวร์
+"me_about_update_title" = "อัปเดตคำอธิบาย";
+// หน้าตอบรับการบริการลูกค้าทั่วไป
+"me_feedback" = "คำติชมปัญหา";
+"me_feedback_title" = "กรอกชื่อเรื่อง";
+"me_feedback_content" = "กรอกข้อความ";
+"me_feedback_tip" = "โปรดป้อนเนื้อหาหรือเลือกรูปภาพ";
+
+"week1" = "วันจันทร์";
+"week2" = "วันอังคาร";
+"week3" = "วันพุธ";
+"week4" = "วันพฤหัสบดี";
+"week5" = "วันศุกร์";
+"week6" = "วันเสาร์";
+"week7" = "วันอาทิตย์";
+
+"logout" = "ลบบัญชี";
+"logout_toast" = "ไม่ว่าจะเป็นการลบหมายเลขบัญชี？";

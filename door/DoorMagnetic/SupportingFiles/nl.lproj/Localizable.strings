@@ -1,0 +1,193 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "Annuleren";
+"comm_yes" = "Bevestigen";
+"comm_success" = "Succes";
+"comm_failure" = "Fout";
+"comm_delete" = "Verwijderen";
+
+// login pagina
+"login_mobile_login" = "Inloggen met mobiel telefoonnummer";
+"login_mobile_num" = "Mobiel telefoonnummer (alleen in China)";
+"login_mobile_code" = "Verificatiecode";
+"login_get_code" = "Verificatiecode ophalen";
+"login_login" = "Inloggen";
+"register_title" = "Registreren";
+"register_phone_or_email" = "Mobiel telefoonnummer/e-mailadres";
+"login_password_placeholder" = "Voer uw wachtwoord in";
+"login_forget_password" = "Wachtwoord vergeten";
+"login_phone_title" = "Inloggen met mobiel telefoonnummer";
+"login_password_title" = "Wachtwoord inloggen";
+"login_read_and_agree" = "Ik heb het gelezen en ga ermee akkoord";
+"login_privacy_policy" = "Privacybeleid";
+"login_and" = "en";
+"login_user_agreement" = "\"Gebruikersovereenkomst\"";
+"login_selected_agreement_toast" = "Ga akkoord met het \"Privacybeleid\" en de \"Gebruikersovereenkomst\"";
+"login_reget_code" = "Opnieuw verzenden";
+"login_mobile_num_toast" = "Voer uw mobiele telefoonnummer in";
+"login_mobile_code_toast" = "Voer de verificatiecode in";
+"login_mobile_num_correct_toast" = "Voer het juiste account in";
+"login_toast_fail" = "Inloggen mislukt";
+// registratiepagina
+"register_password_ensure" = "Wachtwoordbevestiging";
+"register_account_toast" = "Voer gebruikersnaam in";
+"register_password_toast" = "De wachtwoorden zijn twee keer verschillend";
+"register_password_count_toast" = "Wachtwoordlengte is 5-20 tekens";
+
+// Huisdeursensor
+"tabbar_menci" = "Deursensor";
+"main_add_device" = "Apparaat toevoegen";
+"main_center_title" = "Mijn apparaat";
+"main_weather" = "Weer";
+"main_alarm" = "Alarm";
+"main_quick_recording" = "Snelle opname";
+"main_alarm_tip" = "Wanneer u de alarmmodus gebruikt, zijn andere steminstellingen tijdelijk ongeldig";
+"main_alarm_close_tip" = "Sluit de alarmmodus en ga verder met de handeling";
+"main_recording_close_tip" = "Sluit de snelle opname voordat u doorgaat";
+"main_recording" = "Opname";
+"main_recording_tip" = "Als u de snelle opnamemodus gebruikt, zijn andere steminstellingen tijdelijk ongeldig";
+//Startpagina-selecteer adrespop-upvenster
+"address_pop_address" = "Selecteer een adres:";
+"address_pop_count" = "Selecteer het aantal keren:";
+//Startpagina-selecteer tijd pop-upvenster
+"time_pop_start" = "Starttijd:";
+"time_pop_end" = "Eindtijd:";
+//Startpagina-selecteer pop-upvenster voor opnemen
+"record_pop_history" = "Geschiedenisopname";
+"record_pop_again" = "Opnieuw opnemen";
+"record_pop_close" = "Sluiten";
+"record_pop_save" = "opslaan";
+"record_pop_tip" = "Lang indrukken om stem op te nemen";
+
+//Voeg apparaatzoekapparaatpromptpagina toe
+"main_binding_device" = "Koppelend apparaat";
+"main_binding_condition1_1" = "1. Bevestig dat u de telefoon wilt inschakelen";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "En verbinding";
+"main_binding_condition1_4" = "2.4GWIFI-netwerk. (Zoals weergegeven in de onderstaande afbeelding, is de WIFI-naam zonder \"_5G\" een 2.4G-netwerk)";
+"main_binding_condition2_1" = "2. Druk op de knop op de deursensor";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Zet het blauwe licht aan en activeer het apparaat.";
+"main_binding_condition3_1" = "3. Klik op de onderstaande knop,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "uitrustingsnetwerkdistributie uitvoeren.";
+"main_search_device" = "Zoek apparaat";
+"main_search_device_success" = "Zoek apparaat succesvol";
+
+"main_search_bluetooth_fail" = "Bluetooth-verbinding mislukt";
+"main_search_searching" = "Zoeken...";
+"main_search_open_bluetooth_tip" = "Schakel Bluetooth in";
+"main_search_no_address_tip" = "De toestemming voor de geografische locatie is niet verkregen";
+//Apparaatbindapparaat toevoegen
+"main_device_connecting" = "Apparaat verbinding maken...";
+"main_device_bingding" = "Apparaatbinding...";
+"main_device_bingding_noimsi" = "Imsi is niet verkregen";
+"main_device_bingding_fail" = "Apparaatbinding succesvol";
+"main_device_bingding_success" = "Apparaatbinding mislukt";
+//Voeg een pop-upvenster voor het zoeken naar apparaten toe
+"main_search_device_fail" = "Zoeken mislukt";
+"main_search_device_fail_subtitle" = "Apparaat niet gedetecteerd";
+"main_search_device_again" = "Opnieuw zoeken";
+//Apparaat-bind-apparaatpagina toevoegen
+"main_device_binding_fail" = "Koppeling mislukt";
+"main_device_binding_fail_subtitle" = "Verkeerd WIFI-wachtwoord";
+"main_device_binding_again" = "Opnieuw verbinden";
+"main_binding_device_name" = "Apparaatnaam";
+"main_binding_device_name_place" = "Geef uw apparaat een naam";
+"main_binding_device_wifi_name" = "WiFi-naam";
+"main_binding_device_wifi_name_sub" = "(Selecteer 2.4GWIFI)";
+"main_binding_device_wifi_pass" = "WIFI-wachtwoord";
+"main_binding_device_wifi_pass_place" = "Voer uw wachtwoord in";
+"main_binding_device_wifi_toast" = "Voer de WiFi-naam in";
+"main_binding_device_wifi_pass_toast" = "Voer het WIFI-wachtwoord in";
+//Apparaatgegevens
+"main_deviceInfo_title" = "Apparaatgegevens";
+"main_deviceInfo_record" = "Verander record";
+"main_deviceInfo_deviceId" = "Apparaat-ID";
+"main_deviceInfo_state" = "Deursensorstatus";
+"main_deviceInfo_wifi" = "WIFI-naam";
+"main_deviceInfo_dianchi" = "Batterij";
+"main_deviceInfo_reset" = "Herconfiguratie van het netwerk";
+"main_deviceInfo_delete" = "Ontkoppel apparaat";
+"main_deviceInfo_on" = "aan";
+"main_deviceInfo_off" = "uit";
+"main_deviceInfo_high_battery" = "Batterij bijna leeg";
+"main_deviceInfo_low_battery" = "Batterij bijna leeg";
+//Apparaatdetails - Pop-upvenster Apparaat ontkoppelen
+"unbind_device_tip" = "Het apparaat ontkoppelen?";
+
+
+
+// Scenario-startpagina
+"tabbar_scene" = "modus";
+"scene_delete_tip" = "Weet je zeker dat je wilt verwijderen?";
+"scene_edit" = "Modus instellen";
+// Scenario-aanpassing van de scenario-pay-per-view-subpagina
+"scene_edit_count" = "Pay-per-view";
+"scene_edit_name_place" = "Voer in";
+"scene_edit_scene_name" = "schemanaam";
+"scene_edit_choose_time" = "Kies datum";
+"scene_edit_device_name" = "Apparaatnaam";
+"scene_edit_play_count" = "Aantal keer afgespeeld";
+"scene_edit_choose_voice" = "Kies stem";
+"scene_edit_scene_name_tip" = "Voer de modusnaam in";
+"scene_edit_choose_time_tip" = "Kies datum en tijd";
+"scene_edit_choose_voice_tip" = "Kies een stem";
+// Scenario-aanpassing van de scenario-getimede afspeelsubpagina
+"scene_edit_time" = "geplande weergave";
+"scene_edit_week" = "Herhaald afspelen";
+"scene_edit_start" = "Starttijd";
+"scene_edit_end" = "Eindtijd";
+"scene_edit_week_tip" = "Selecteer een herhaaltijd";
+"scene_edit_start_tip" = "Selecteer een starttijd";
+"scene_edit_end_tip" = "Selecteer de eindtijd";
+// Scenario-selecteer spraakpagina
+"scene_edit_record" = "Opname";
+
+
+
+// Voice-startpagina
+"tabbar_yuyin" = "Stem";
+"yuyin_recommend" = "aanbevolen";
+"yuyin_hot" = "Heet";
+"voice_play" = "spelen";
+"voice_pause" = "Pauze";
+"voice_count_unit" = "tijden";
+
+
+// Algemeen-startpagina
+"tabbar_tongyong" = "Algemeen";
+"me_logout_tip" = "Wilt u zich afmelden?";
+// Algemene instellingenpagina
+"me_setting" = "instelling";
+"change_password_title" = "Wachtwoord wijzigen";
+// Algemeen-Over-pagina
+"me_about" = "over";
+"me_about_version" = "Firmwareversie";
+"me_about_agreement" = "Serviceovereenkomst";
+"me_about_policy" = "Privacybeleid";
+"me_about_user_manual" = "Gebruiksaanwijzing";
+// Algemene informatie over firmware-updatepagina
+"me_about_update_title" = "Beschrijving bijwerken";
+// Algemene feedbackpagina van de klantenservice
+"me_feedback" = "Feedback over problemen";
+"me_feedback_title" = "Vul de titel in";
+"me_feedback_content" = "Vul de tekst in";
+"me_feedback_tip" = "Voer inhoud in of selecteer een afbeelding";
+
+"week1" = "maandag";
+"week2" = "dinsdag";
+"week3" = "woensdag";
+"week4" = "donderdag";
+"week5" = "Vrijdag";
+"week6" = "zaterdag";
+"week7" = "zondag";
+
+"logout" = "Account verwijderen";
+"logout_toast" = "Wilt u het account verwijderen？";

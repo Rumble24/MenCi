@@ -1,0 +1,198 @@
+/* 
+  Localizable.strings
+  DoorMagnetic
+
+  Created by rumble on 2023/11/27.
+  
+*/
+
+"comm_no" = "Cancelar";
+"comm_yes" = "Aceptar";
+"comm_success" = "Éxito";
+"comm_failure" = "Error";
+"comm_delete" = "Eliminar";
+
+// página de inicio de sesión
+"login_mobile_login" = "Iniciar sesión con número de teléfono móvil";
+"login_mobile_num" = "Número de teléfono móvil (sólo en China)";
+"login_mobile_code" = "Código de verificación";
+"login_get_code" = "Obtener código de verificación";
+"login_login" = "Iniciar sesión";
+"register_title" = "Registrarse";
+"register_phone_or_email" = "Número de teléfono móvil/correo electrónico";
+"login_password_placeholder" = "Ingrese su contraseña";
+"login_forget_password" = "Olvidé mi contraseña";
+"login_phone_title" = "Iniciar sesión con número de teléfono móvil";
+"login_password_title" = "Inicio de sesión con contraseña";
+"login_read_and_agree" = "He leído y acepto";
+"login_privacy_policy" = "Política de privacidad";
+"login_and" = "y";
+"login_user_agreement" = "\"Acuerdo de usuario\"";
+"login_selected_agreement_toast" = "Acepte la \"Política de privacidad\" y el \"Acuerdo de usuario\"";
+"login_reget_code" = "Reenviar";
+"login_mobile_num_toast" = "Introduzca su número de teléfono móvil";
+"login_mobile_code_toast" = "Ingrese el código de verificación";
+"login_mobile_num_correct_toast" = "Introduzca la cuenta correcta";
+"login_toast_fail" = "Error al iniciar sesión";
+// página de registro
+"register_password_ensure" = "Confirmación de contraseña";
+"register_account_toast" = "Ingrese el nombre de usuario";
+"register_password_toast" = "Las contraseñas son dos veces diferentes";
+"register_password_count_toast" = "La longitud de la contraseña es de 5 a 20 caracteres";
+
+// sensor de puerta de casa
+"tabbar_menci" = "Sensor de puerta";
+"main_add_device" = "Agregar dispositivo";
+"main_center_title" = "Mi dispositivo";
+"main_weather" = "Tiempo";
+"main_alarm" = "Alarma";
+"main_quick_recording" = "Grabación rápida";
+"main_alarm_tip" = "Cuando se utiliza el modo de alarma, otras configuraciones de voz dejarán de ser válidas temporalmente";
+"main_alarm_close_tip" = "Cierre el modo de alarma y continúe con la operación";
+"main_recording_close_tip" = "Cierre la grabación rápida antes de continuar";
+"main_recording" = "Grabación";
+"main_recording_tip" = "Al utilizar el modo de grabación rápida, otras configuraciones de voz dejarán de ser válidas temporalmente";
+//Ventana emergente de selección de dirección de página de inicio
+"address_pop_address" = "Seleccione una dirección:";
+"address_pop_count" = "Seleccione el número de veces:";
+//Ventana emergente de selección de hora de página de inicio
+"time_pop_start" = "Hora de inicio:";
+"time_pop_end" = "Hora de finalización:";
+//Ventana emergente de grabación de selección de página de inicio
+"record_pop_history" = "Grabación del historial";
+"record_pop_again" = "Volver a grabar";
+"record_pop_close" = "Cerrar";
+"record_pop_save" = "guardar";
+"record_pop_tip" = "Mantenga presionado para grabar voz";
+
+// Agregar página de solicitud de dispositivo de búsqueda de dispositivo
+"main_binding_device" = "Dispositivo de enlace";
+"main_binding_condition1_1" = "1. Confirme para encender el teléfono";
+"main_binding_condition1_2" = "Bluetooth";
+"main_binding_condition1_3" = "Y conexión";
+"main_binding_condition1_4" = "Red WIFI 2,4G. (Como se muestra en la figura siguiente, el nombre WIFI sin \"_5G\" es una red 2,4G)";
+"main_binding_condition2_1" = "2. Presione el botón del sensor de la puerta";
+"main_binding_condition2_2" = "";
+"main_binding_condition2_3" = "Enciende la luz azul y activa el dispositivo.";
+"main_binding_condition3_1" = "3. Haga clic en el botón inferior,";
+"main_binding_condition3_2" = "";
+"main_binding_condition3_3" = "llevar a cabo la red de distribución de equipos.";
+"main_search_device" = "Dispositivo de búsqueda";
+"main_search_device_success" = "Buscar dispositivo correctamente";
+
+"main_search_bluetooth_fail" = "Error en la conexión Bluetooth";
+"main_search_searching" = "Buscando...";
+"main_search_open_bluetooth_tip" = "Active Bluetooth";
+"main_search_no_address_tip" = "No se obtuvo el permiso de ubicación geográfica";
+//Agregar dispositivo de enlace de dispositivo
+"main_device_connecting" = "Dispositivo conectando...";
+"main_device_bingding" = "Enlace de dispositivo...";
+"main_device_bingding_noimsi" = "No se obtuvo Imsi";
+"main_device_bingding_fail" = "La vinculación del dispositivo se realizó correctamente";
+"main_device_bingding_success" = "Error al vincular el dispositivo";
+//Añadir ventana emergente de fallo de búsqueda de dispositivo
+"main_search_device_fail" = "La búsqueda falló";
+"main_search_device_fail_subtitle" = "Dispositivo no detectado";
+"main_search_device_again" = "Buscar de nuevo";
+// Agregar página de dispositivo vinculado al dispositivo
+"main_device_binding_fail" = "Error al vincular";
+"main_device_binding_fail_subtitle" = "Contraseña WIFI incorrecta";
+"main_device_binding_again" = "Reenlazar";
+"main_binding_device_name" = "Nombre del dispositivo";
+"main_binding_device_name_place" = "Por favor, asigne un nombre a su dispositivo";
+"main_binding_device_wifi_name" = "Nombre de WiFi";
+"main_binding_device_wifi_name_sub" = "(Seleccione 2,4GWIFI)";
+"main_binding_device_wifi_pass" = "Contraseña WIFI";
+"main_binding_device_wifi_pass_place" = "Ingrese su contraseña";
+"main_binding_device_wifi_toast" = "Ingrese el nombre de WiFi";
+"main_binding_device_wifi_pass_toast" = "Introduzca la contraseña de WIFI";
+//Detalles del dispositivo
+"main_deviceInfo_title" = "Detalles del dispositivo";
+"main_deviceInfo_record" = "Cambiar registro";
+"main_deviceInfo_deviceId" = "ID del dispositivo";
+"main_deviceInfo_state" = "Estado del sensor de puerta";
+"main_deviceInfo_wifi" = "nombre de WIFI";
+"main_deviceInfo_dianchi" = "Batería";
+"main_deviceInfo_reset" = "Reconfiguración de la red";
+"main_deviceInfo_delete" = "Desvincular dispositivo";
+"main_deviceInfo_on" = "activado";
+"main_deviceInfo_off" = "apagado";
+"main_deviceInfo_high_battery" = "Batería alta";
+"main_deviceInfo_low_battery" = "Batería baja";
+//Detalles del dispositivo: ventana emergente para desvincular el dispositivo
+"unbind_device_tip" = "¿Desvincular el dispositivo?";
+
+
+
+// Escenario-Página de inicio
+"tabbar_scene" = "Modo";
+"scene_delete_tip" = "¿Está seguro de que desea eliminarla?";
+"scene_edit" = "Establecer modo";
+// Subpágina escenario-modificar escenario-pago por evento
+"scene_edit_count" = "Pago por evento";
+"scene_edit_name_place" = "Por favor, introduzca";
+"scene_edit_scene_name" = "nombre del esquema";
+"scene_edit_choose_time" = "Elegir fecha";
+"scene_edit_device_name" = "Nombre del dispositivo";
+"scene_edit_play_count" = "Número de reproducciones";
+"scene_edit_choose_voice" = "Elegir voz";
+"scene_edit_scene_name_tip" = "Introduzca el nombre del modo";
+"scene_edit_choose_time_tip" = "Elija fecha y hora";
+"scene_edit_choose_voice_tip" = "Elija una voz";
+// Subpágina de reproducción cronometrada de escenario de modificación de escenario
+"scene_edit_time" = "reproducción programada";
+"scene_edit_week" = "Repetir reproducción";
+"scene_edit_start" = "Hora de inicio";
+"scene_edit_end" = "Hora de finalización";
+"scene_edit_week_tip" = "Seleccione una hora de repetición";
+"scene_edit_start_tip" = "Seleccione una hora de inicio";
+"scene_edit_end_tip" = "Seleccione la hora de finalización";
+// Página de voz de selección de escenario
+"scene_edit_record" = "Grabación";
+
+
+
+// Página de inicio de voz
+"tabbar_yuyin" = "Voz";
+"yuyin_recommend" = "recomendado";
+"yuyin_hot" = "Caliente";
+"voice_play" = "reproducir";
+"voice_pause" = "Pausa";
+"voice_count_unit" = "veces";
+
+
+// Página de inicio general
+"tabbar_tongyong" = "General";
+"me_logout_tip" = "¿Quieres cerrar sesión?";
+// página de configuración general
+"me_setting" = "configuración";
+"change_password_title" = "Cambiar contraseña";
+// Página General-Acerca de
+"me_about" = "acerca de";
+"me_about_version" = "Versión de firmware";
+"me_about_agreement" = "Acuerdo de servicio";
+"me_about_policy" = "Política de privacidad";
+"me_about_user_manual" = "Instrucciones de uso";
+// Página general sobre actualización de firmware
+"me_about_update_title" = "Descripción de actualización";
+// Página de comentarios generales de servicio al cliente
+"me_feedback" = "Comentarios sobre problemas";
+"me_feedback_title" = "Rellene el título";
+"me_feedback_content" = "Rellene el texto";
+"me_feedback_tip" = "Ingrese el contenido o seleccione una imagen";
+
+"week1" = "Lunes";
+"week2" = "Martes";
+"week3" = "Miércoles";
+"week4" = "Jueves";
+"week5" = "Viernes";
+"week6" = "Sábado";
+"week7" = "Domingo";
+
+"logout" = "Eliminar cuenta";
+"logout_toast" = "Si eliminar la cuenta？";
+
+
+
+
+
